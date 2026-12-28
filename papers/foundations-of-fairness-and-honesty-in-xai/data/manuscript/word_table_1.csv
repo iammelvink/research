@@ -1,0 +1,7 @@
+"Previous review","Focus","Gap","What this review adds"
+"Algorithmic bias and AI ethics principles (Ntoutsi et al., 2020; Piano, 2020)","Accountability and fairness","Honesty not named","Honesty as non-deceptiveness and fidelity, studied with fairness"
+"XAI in clinical contexts (Hildt, 2025; Jeyaraman et al., 2023; Shad et al., 2021)","Safety and trust in healthcare","Honesty not named; one sector","Adequate explanation linked to honesty across several sectors"
+"FAT and privacy in AI (Puiu et al., 2021; Taherdoost, 2023; Zhdanov et al., 2022)","Tensions between privacy, transparency and fairness","Honesty not paired with fairness","Fairness-honesty relationship; causality as part of honesty"
+"Causability, trustworthy AI, LLMs and regulation (Chen et al., 2024; Chou et al., 2022; Holzinger et al., 2022; Pavlidis, 2024; Wang & Zhang, 2024)","Causal understanding, robustness, societal risk, legal compliance","Honesty not named","Explanation in high-stakes prediction; caution against compliance theatre"
+"Value conflicts in AI (Ferry et al., 2025)","Tensions between fairness, interpretability and privacy","Honesty not named","Taxonomy joining fairness and honesty (FHIT)"
+"This review","Fairness together with honesty","Journals, English, two databases","FHIT built from 110 studies: seven fairness constructs, six honesty constructs, five interdependencies"

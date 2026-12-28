@@ -1,0 +1,22 @@
+Figure 1:
+  name: Six phases in XAI ethics
+  kind: conceptual
+  paragraphs: [55, 61]
+Figure 3: {name: Data handling process, kind: process, files: R/ingest.R; R/replicate.R; data/exports/checksums.csv}
+Figure 10:
+  name: Trade-offs and harms
+  kind: conceptual
+  paragraphs: [144, 146]
+Figure 11:
+  name: FHIT
+  kind: conceptual
+  paragraphs: [123, 164]
+Figure 12:
+  name: FHIT lifecycle layers
+  kind: conceptual
+  paragraphs: [164, 164]
+Table 1: {name: Previous reviews, kind: synthesis, claims: Table 1}
+Table 2: {name: Criteria and screening, kind: criteria}
+Table 3: {name: Approach-risks, kind: synthesis, claims: Table 3}
+Table 4: {name: Findings by RQ, kind: synthesis, claims: Table 4}
+Table 5: {name: Study appraisal by evidence tradition, kind: study, claims: Table 5}

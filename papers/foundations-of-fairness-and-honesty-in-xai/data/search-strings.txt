@@ -1,0 +1,73 @@
+16-04-2026
+
+WoS:
+
+TS=(
+  (explainab* OR interpretab* OR "XAI" OR "feature importance" OR salien* OR counterfactual* OR "partial dependence" OR SHAP OR LIME OR "rule-based" OR "white-box" OR transparent*)
+  AND
+  (fairness OR fair* OR bias OR "algorithmic bias" OR discriminat* OR "disparate impact" OR equit* OR parity OR "equal* odds" OR "equal* opportunit*" OR "demographic parity" OR calibration OR truthful* OR honest* OR faithful* OR fidelity)
+  AND
+  ("machine learning" OR "artificial intelligence" OR "deep learning" OR algorithm* OR model*)
+  AND
+  (predict* OR classification OR regression OR "decision support" OR risk*)
+  AND
+  (theor* OR ethic* OR philosoph* OR normative)
+)
+AND
+(
+  PY=(1999 OR 2000 OR 2001 OR 2002 OR 2003 OR 2004 OR 2005 OR 2006 OR 2007 OR 2008 OR 2009 OR 2010 OR 2011 OR 2012 OR 2013 OR 2014 OR 2015 OR 2016 OR 2017 OR 2018 OR 2019 OR 2020 OR 2021 OR 2022 OR 2023 OR 2024 OR 2025)
+  AND DT="ARTICLE"
+  AND LA="ENGLISH"
+)
+
+Scopus:
+
+TITLE-ABS-KEY( 
+	( "explainab*" OR "interpretab*" OR "xai" OR "feature importance" OR salien* OR "counterfactual*" OR "partial dependence" OR "shap" OR "lime" OR "rule-based" OR "white-box" OR "glass-box" OR transparent* ) 
+	AND 
+	( fairness OR fair* OR bias OR bias* OR discriminat* OR "disparate impact" OR equit* OR parity OR "equal* odds" OR "equal* opportunit*" OR "demographic parity" OR calibration OR truthful* OR honest* OR faithful* OR fidelity ) 
+	AND 
+	( "machine learning" OR "artificial intelligence" OR "deep learning" OR algorithm* OR model* ) 
+	AND 
+	( predict* OR classification OR regression OR "decision support" OR risk* ) 
+	AND 
+	( theor* OR ethic* OR philosoph* OR normative ) ) 
+	AND 
+	PUBYEAR > 1998 AND PUBYEAR < 2026 AND ( LIMIT-TO ( SRCTYPE,"j" ) ) AND ( LIMIT-TO ( DOCTYPE,"ar" ) ) AND ( LIMIT-TO ( LANGUAGE,"English" ) )
+
+26-08-2025
+
+WoS:
+
+TS=(
+  (explainab* OR interpretab* OR "XAI" OR "feature importance" OR salien* OR counterfactual* OR "partial dependence" OR SHAP OR LIME OR "rule-based" OR "white-box" OR transparent*)
+  AND
+  (fairness OR fair* OR bias OR "algorithmic bias" OR discriminat* OR "disparate impact" OR equit* OR parity OR "equal* odds" OR "equal* opportunit*" OR "demographic parity" OR calibration OR truthful* OR honest* OR faithful* OR fidelity)
+  AND
+  ("machine learning" OR "artificial intelligence" OR "deep learning" OR algorithm* OR model*)
+  AND
+  (predict* OR classification OR regression OR "decision support" OR risk*)
+  AND
+  (theor* OR ethic* OR philosoph* OR normative)
+)
+AND
+(
+  PY=(1999 OR 2000 OR 2001 OR 2002 OR 2003 OR 2004 OR 2005 OR 2006 OR 2007 OR 2008 OR 2009 OR 2010 OR 2011 OR 2012 OR 2013 OR 2014 OR 2015 OR 2016 OR 2017 OR 2018 OR 2019 OR 2020 OR 2021 OR 2022 OR 2023 OR 2024)
+  AND DT="ARTICLE"
+  AND LA="ENGLISH"
+)
+
+Scopus:
+
+TITLE-ABS-KEY( 
+	( "explainab*" OR "interpretab*" OR "xai" OR "feature importance" OR salien* OR "counterfactual*" OR "partial dependence" OR "shap" OR "lime" OR "rule-based" OR "white-box" OR "glass-box" OR transparent* ) 
+	AND 
+	( fairness OR fair* OR bias OR bias* OR discriminat* OR "disparate impact" OR equit* OR parity OR "equal* odds" OR "equal* opportunit*" OR "demographic parity" OR calibration OR truthful* OR honest* OR faithful* OR fidelity ) 
+	AND 
+	( "machine learning" OR "artificial intelligence" OR "deep learning" OR algorithm* OR model* ) 
+	AND 
+	( predict* OR classification OR regression OR "decision support" OR risk* ) 
+	AND 
+	( theor* OR ethic* OR philosoph* OR normative ) ) 
+	AND 
+	PUBYEAR > 1998 AND PUBYEAR < 2025 AND ( LIMIT-TO ( SRCTYPE,"j" ) ) AND ( LIMIT-TO ( DOCTYPE,"ar" ) ) AND ( LIMIT-TO ( LANGUAGE,"English" ) )

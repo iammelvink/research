@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='518.40pt' height='267.84pt' viewBox='0 0 518.40 267.84'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MTguNDB8MC4wMHwyNjcuODQ='>
+    <rect x='0.00' y='0.00' width='518.40' height='267.84' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTguNDB8MC4wMHwyNjcuODQ=)'>
+<rect x='0.00' y='0.00' width='518.40' height='267.84' style='stroke-width: 0.97; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMTY5LjE0fDUxMy40Mnw0Ljk4fDI1MC45Ng=='>
+    <rect x='169.14' y='4.98' width='344.28' height='245.98' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTY5LjE0fDUxMy40Mnw0Ljk4fDI1MC45Ng==)'>
+<polyline points='169.14,232.96 513.42,232.96 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,202.96 513.42,202.96 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,172.97 513.42,172.97 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,142.97 513.42,142.97 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,112.97 513.42,112.97 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,82.97 513.42,82.97 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,52.98 513.42,52.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,22.98 513.42,22.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='169.14,250.96 169.14,4.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='242.70,250.96 242.70,4.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='316.27,250.96 316.27,4.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='389.83,250.96 389.83,4.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='463.39,250.96 463.39,4.98 ' style='stroke-width: 0.97; stroke: #EBEBEB; stroke-linecap: butt;' />
+<rect x='169.14' y='223.66' width='0.00' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='193.66' width='7.36' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='163.67' width='44.14' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='133.67' width='102.99' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='103.67' width='139.77' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='73.68' width='272.19' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='43.68' width='279.55' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<rect x='169.14' y='13.68' width='286.90' height='18.60' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #257DE0;' />
+<text x='170.06' y='235.92' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>0</text>
+<text x='177.41' y='205.92' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>1</text>
+<text x='214.19' y='175.92' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>6</text>
+<text x='273.96' y='145.92' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>14</text>
+<text x='310.75' y='115.93' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>19</text>
+<text x='443.16' y='85.93' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>37</text>
+<text x='450.52' y='55.93' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>38</text>
+<text x='457.88' y='25.94' style='font-size: 8.25px;fill: #191919; font-family: "Arial";'>39</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTguNDB8MC4wMHwyNjcuODQ=)'>
+<text x='164.65' y='235.83' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Honesty family (honest, truth, faithful, fidelity)</text>
+<text x='164.65' y='205.83' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Deception-related (decepti, misinform)</text>
+<text x='164.65' y='175.83' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Counterfactual</text>
+<text x='164.65' y='145.83' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Fairness and explanation together</text>
+<text x='164.65' y='115.84' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>No fairness, explanation or ethics term</text>
+<text x='164.65' y='85.84' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Explanation family</text>
+<text x='164.65' y='55.84' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Fairness family</text>
+<text x='164.65' y='25.85' text-anchor='end' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>Ethics and trust family</text>
+<text x='169.14' y='261.17' text-anchor='middle' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>0</text>
+<text x='242.70' y='261.17' text-anchor='middle' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>10</text>
+<text x='316.27' y='261.17' text-anchor='middle' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>20</text>
+<text x='389.83' y='261.17' text-anchor='middle' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>30</text>
+<text x='463.39' y='261.17' text-anchor='middle' style='font-size: 8.00px;fill: #4D4D4D; font-family: "Arial";'>40</text>
+</g>
+</g>
+</svg>

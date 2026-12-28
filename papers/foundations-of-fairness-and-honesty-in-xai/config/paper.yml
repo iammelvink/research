@@ -1,0 +1,10 @@
+title: Foundations of fairness and honesty in XAI
+years: [1999, 2025]
+study_table: 5
+reported: {wos: 1669, scopus: 1940, total: 3609, duplicates: 1175, retracted: 2, filter_dropped: 767, non_article: 69, out_of_range: 65, screened: 2015, ta_excluded: 1878, full_text: 137, not_retrieved: 3, ft_excluded: 24, included: 110}
+selection_figure: Figure 2
+figures: {Figure 4: Studies per year, Figure 5: Studies per cross-theme, Figure 6: Publication timing, Figure 7: Listed and mapped studies per year, Figure 8: Term families, Figure 9: Term families by period}
+series:
+  Figure 7: [Included studies, Mapped to a theme]
+chart_tolerance: {Figure 9: 1}
+max_tables: 5

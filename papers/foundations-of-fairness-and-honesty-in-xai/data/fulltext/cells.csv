@@ -1,0 +1,2292 @@
+"batch","row","cell","text"
+"Batch1",1,1,"Title"
+"Batch1",1,2,"Relevance"
+"Batch1",1,3,"Relevance (Tiny)"
+"Batch1",1,4,"Data"
+"Batch1",1,5,"Relevance - Reviewed"
+"Batch1",2,1,"2017-PREDICTIVE ANALYTICS FOR CITY AGENCIES LESSONS FROM CHILDREN'S SERVICESR-.pdf"
+"Batch1",2,2,"Relevant: ""Relevant"". Justification: Article discusses ethical framework for predictive algorithms in public services, aligning with high-stakes domains and ethical considerations in AI. Research type: ""Primary + conceptual/empirical"""
+"Batch1",2,3,"Relevant: ""Relevant"". Justification: Article explores ethical frameworks for predictive analytics in public services. Research type: ""Primary + conceptual/empirical""."
+"Batch1",2,5,"Relevance: Relevant
+Domain/Sector:
+Public service
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics, fairness"
+"Batch1",3,1,"2018-A HARM-REDUCTION FRAMEWORK FOR ALGORITHMIC FAIRNESSM et al.-.pdf"
+"Batch1",3,2,"Relevant: Relevant. Justification: Article proposes a harm-reduction framework for algorithmic fairness, focusing on ethical considerations and the distribution of harms in high-stakes domains like criminal justice, aligning with the SLR's focus on conceptual works and ethical framing of AI systems. Research type: Primary, conceptual/theoretical"
+"Batch1",3,3,"Relevant: Relevant. Justification: Article proposes harm-reduction framework for algorithmic fairness, aligning with ethical framing criteria. Research type: Primary, conceptual/theoretical"
+"Batch1",3,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+Algorithmic fairness"
+"Batch1",4,1,"2018-COMPUTER SYSTEMS FIT FOR THE LEGAL PROFESSIONS-.pdf"
+"Batch1",4,2,"Relevant: ""Relevant""
+Justification: ""Article explores ethical framing, XAI in law, decision-support systems""
+Research type: ""Primary: Conceptual/Theoretical"""
+"Batch1",4,3,"Relevant: ""Relevant""
+Justification: ""Explores XAI ethics, legal domain, decision-support systems""
+Research type: ""Primary: Conceptual/Theoretical"""
+"Batch1",4,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+XAI ethics in decision support systems"
+"Batch1",5,1,"2018-The Intuitive Appeal of Explainable MachinesA and S-.pdf"
+"Batch1",5,2,"Relevant: ""Relevant"" 
+Justification: ""Addresses ethical framing, fairness, accountability within XAI; high-stakes domain (law, finance); conceptual grounding.""
+Research type: ""Primary conceptual"""
+"Batch1",5,3,"Relevant: ""Relevant""
+Justification: ""Offers robust conceptual grounding for XAI ethics, fairness, accountability in law/finance.""
+Research type: ""Primary conceptual"""
+"Batch1",5,5,"Relevance: Relevant
+Domain/Sector:
+Law, finance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Algorithmic fairness, accountability"
+"Batch1",6,1,"2019-TOWARD FAIR, ACCOUNTABLE, AND TRANSPARENT ALGORITHMS CASE STUDIES ON ALGORITHM INITIATIVES IN KOREAD-.pdf"
+"Batch1",6,2,"Relevant: Relevant
+Justification: Explores fairness, accountability, transparency for algorithms, socio-technical systems, governance, ethics, and societal impact in AI.
+Research type: Primary (Journal Article)"
+"Batch1",6,3,"Relevant: Relevant
+Justification: Explores algorithmic fairness, accountability, transparency; socio-technical systems; governance; ethics; societal impacts
+Research type: Primary (Journal Article)"
+"Batch1",6,5,"Relevance: Relevant
+Domain/Sector:
+Governance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Algorithmic fairness, accountability, transparency.
+“algorithmic governance”"
+"Batch1",7,1,"2020-BEYOND ALGORITHMIC REFORMISM FORWARD ENGINEERING THE DESIGNS OF ALGORITHMIC SYSTEMSP-.pdf"
+"Batch1",7,2,"Relevant: Relevant
+Justification: Critiques algorithmic reformism; proposes forward engineering for ethical AI design.
+Research type: Primary: conceptual/methodological"
+"Batch1",7,3,"Relevant: Relevant
+Justification: Critiques algorithmic reformism; proposes forward engineering for ethical AI design.
+Research type: Primary: conceptual/methodological"
+"Batch1",7,5,"Relevance: Relevant
+Domain/Sector:
+Engineering
+Research type:
+Primary conceptual
+Dimensions discussed:
+Algorithmic fairness, transparency, interpretation"
+"Batch1",8,1,"2020-BIAS IN DATA-DRIVEN ARTIFICIAL IN℡LIGENCE SYSTEMS; AN INTRODUCTORY SURVEYE et al.-.pdf"
+"Batch1",8,2,"Relevant: Relevant
+Justification: Survey covers bias, fairness, and ethical considerations in AI systems, aligning with SLR scope.
+Research type: Primary, survey"
+"Batch1",8,3,"Relevant: Relevant
+Justification: Survey covers bias, fairness, ethics, and accountability in AI.
+Research type: Primary, survey"
+"Batch1",8,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Algorithmic bias, fairness, ethics.
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",9,1,"2020-ETHICAL PRINCIPLES IN MACHINE LEARNING AND ARTIFICIAL IN℡LIGENCE CASES FROM THE FIELD AND POSSIBLES-.pdf"
+"Batch1",9,2,"Relevant: ""Relevant""
+Justification: Article discusses ethical principles, fairness, accountability in ML/AI systems, including high-stakes domains.
+Research type: ""Primary + conceptual/review"""
+"Batch1",9,3,"Relevant: Relevant
+Justification: Article discusses ethical principles, fairness, accountability in ML/AI systems, including high-stakes domains. It addresses ethical framing of interpretable AI.
+Research type: Non-primary + conceptual/review"
+"Batch1",9,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Fairness, accountability in ML.
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",10,1,"2020-FROM LOCAL EXPLANATIONS TO GLOBAL UNDERSTANDING WITH EXPLAINABLE AI FOR TREESS et al.-.pdf"
+"Batch1",10,2,"Relevant: Irrelevant
+Justification: Lacks explicit fairness/honesty focus; primarily technical.
+Research type: Primary"
+"Batch1",10,3,"Relevant: Irrelevant
+Justification: Lacks explicit fairness, honesty, ethics focus.
+Research type: Primary"
+"Batch1",10,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch1",11,1,"2020-MEASURING ALGORITHMIC FAIRNESSD-.pdf"
+"Batch1",11,2,"Relevant: Relevant
+Justification: Explores fairness conceptualisation, bias mitigation, legal implications for AI, high-stakes domain.
+Research type: Primary, conceptual, normative, legal analysis"
+"Batch1",11,3,"Relevant: Relevant
+Justification: Explores algorithmic fairness conceptually, normatively, legally.
+Research type: Primary - Theoretical/Conceptual Work"
+"Batch1",11,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias"
+"Batch1",12,1,"2020-STIGMA, BIOMARKERS, AND ALGORITHMIC BIAS RECOMMENDATIONS FOR PRECISION BEHAVIORAL HEALTH WITH ARTIFC et al.-.pdf"
+"Batch1",12,2,"Relevant: Relevant
+Justification: Addresses algorithmic bias, ethics, and high-stakes healthcare.
+Research type: Non-primary + Perspective"
+"Batch1",12,3,"Relevant: Relevant
+Justification: Article discusses algorithmic bias, interpretability, and ethical considerations in AI for behavioral health, a high-stakes domain.
+Research type: Non-primary + Perspective"
+"Batch1",12,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary perspective
+Dimensions discussed:
+Bias, ethics"
+"Batch1",13,1,"2020-THEORY IN, THEORY OUT THE USES OF SOCIAL THEORY IN MACHINE LEARNING FOR SOCIAL SCIENCEJ and K-.pdf"
+"Batch1",13,2,"Relevant: Relevant 
+Justification: Paper discusses social theory's role in machine learning for social science, including fairness and bias, aligning with ethical framing of AI systems. 
+Research type: Primary + Theoretical/conceptual"
+"Batch1",13,3,"Relevant: Relevant 
+Justification: Article explores social theory's role in machine learning, addressing fairness and bias.
+Research type: Primary + Theoretical/conceptual"
+"Batch1",13,5,"Relevance: Relevant
+Domain/Sector:
+Social science
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias. “Social theory” as a solution"
+"Batch1",14,1,"2021-BAIT A NEW MEDICAL DECISION SUPPORT TECHNOLOGY BASED ON DISCRETE CHOICE THEORYA et al.-.pdf"
+"Batch1",14,2,"Relevant: Irrelevant
+Justification: Lacks explicit XAI fairness/honesty focus.
+Research type: Primary + empirical study"
+"Batch1",14,3,"Relevant: Irrelevant
+Justification: Lacks explicit XAI fairness/honesty focus.
+Research type: Primary + empirical study "
+"Batch1",14,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Lacks explicit XAI fairness/honesty focus"
+"Batch1",15,1,"2021-DESIGNING CLINICALLY TRANSLATABLE ARTIFICIAL IN℡LIGENCE SYSTEMS FOR HIGH-DIMENSIONAL MEDICAL IMAGINGR et al.-.pdf"
+"Batch1",15,2,"Relevant: Relevant
+Justification: Addresses AI bias, explainability, uncertainty in healthcare.
+Research type: Primary; conceptual, methodological, and review."
+"Batch1",15,3,"Relevant: Relevant
+Justification: Discusses explainability, uncertainty, bias in healthcare AI.
+Research type: Primary; conceptual, methodological, and review."
+"Batch1",15,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+bias, explainability
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",16,1,"2021-EXPLORING POLYPHARMACY WITH ARTIFICIAL IN℡LIGENCE DATA ANALYSIS PROTOCOLC et al.-.pdf"
+"Batch1",16,2,"Relevant: Irrelevant
+Justification: Focuses on polypharmacy, not XAI ethics.
+Research type: Non-primary - protocol."
+"Batch1",16,3,"Relevant: Irrelevant
+Justification: Article details a study protocol, not XAI ethical theory.
+Research type: Non-primary - protocol."
+"Batch1",16,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Non-primary
+Dimensions discussed:
+Focuses on polypharmacy, not XAI ethics."
+"Batch1",17,1,"2021-FAIR AND EFFECTIVE POLICING FOR NEIGHBORHOOD SAFETY UNDERSTANDING AND OVERCOMING SELECTION BIASESW et al.-.pdf"
+"Batch1",17,2,"Relevant: Relevant
+Justification: Article explores fairness, bias mitigation in AI policing.
+Research type: Primary + empirical study"
+"Batch1",17,3,"Relevant: Relevant
+Justification: Article explores fairness, bias mitigation in AI policing.
+Research type: Primary + empirical study "
+"Batch1",17,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness, bias"
+"Batch1",18,1,"2021-FAIRNESS UNDER FEATURE EXEMPTIONS COUNTERFACTUAL AND OBSERVATIONAL MEASURESS et al.-.pdf"
+"Batch1",18,2,"Relevant: ""Relevant""
+Justification: ""Paper discusses fairness, bias mitigation, and conceptualises non-exempt disparity in ML/AI systems, aligning with ethical XAI concerns and high-stakes domains.""
+Research type: ""Primary - Theoretical/Conceptual"""
+"Batch1",18,3,"Relevant: ""Relevant""
+Justification: ""Article conceptualises fairness, mitigates bias, specifically within ML/AI.""
+Research type: ""Primary - Theoretical/Conceptual"""
+"Batch1",18,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias"
+"Batch1",19,1,"2021-IMAGE CROPPING ON TWITTER FAIRNESS METRICS, THEIR LIMITATIONS, AND THE IMPORTANCE OF REPRESENTATIONK et al.-.pdf"
+"Batch1",19,2,"Relevant: Irrelevant
+Justification: Focuses on AI system, not XAI.
+Research type: Non-primary + Case Study"
+"Batch1",19,3,"Relevant: Irrelevant
+Justification: Paper discusses AI fairness, not XAI fairness.
+Research type: Non-primary + Case Study"
+"Batch1",19,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary case study
+Dimensions discussed:
+Fairness, bias.
+
+Cropping based on the single most salient point can amplify small disparities across
+Subgroups.
+
+“representational harm” = where the users do not have the choice to represent themselves as
+Intended."
+"Batch1",20,1,"2021-Privacy-Preserving and Explainable AI for Cardiovascular ImagingA et al.-.pdf"
+"Batch1",20,2,"Relevant: ""Relevant""
+Justification: ""Paper addresses XAI, privacy, and healthcare""
+Research type: ""Primary research article"""
+"Batch1",20,3,"Relevant: ""Relevant""
+Justification: ""Article explores privacy and explainability for AI in healthcare"".
+Research type: ""Primary research article""."
+"Batch1",20,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+XAI, privacy
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",21,1,"2021-SHARED DECISION-MAKING AND MATERNITY CARE IN THE DEEP LEARNING AGE ACKNOWLEDGING AND OVERCOMING INHK et al.-.pdf"
+"Batch1",21,2,"Relevant: Relevant
+Justification: Explores ethical implications; AI bias
+Research type: Primary; conceptual analysis"
+"Batch1",21,3,"Relevant: Relevant
+Justification: Explores ethical AI, bias, healthcare context.
+Research type: Primary; conceptual analysis"
+"Batch1",21,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Bias, ethics"
+"Batch1",22,1,"2021-SYSTEMATIZING AUDIT IN ALGORITHMIC RECRUITMENTE et al.-.pdf"
+"Batch1",22,2,"Relevant: Relevant
+Justification: Explores audit framework for ethical AI recruitment, addressing fairness, bias, transparency.
+Research type: Primary + Journal Article"
+"Batch1",22,3,"Relevant: Relevant
+Justification: Article applies audit framework to AI recruitment, addressing fairness, bias, and transparency concerns.
+Research type: Primary + Journal Article"
+"Batch1",22,5,"Relevance: Relevant
+Domain/Sector:
+Recruitment
+Research type:
+Primary
+Dimensions discussed:
+Fairness, bias, transparency"
+"Batch1",23,1,"2021-TOWARD LEARNING TRUSTWORTHILY FROM DATA COMBINING PRIVACY, FAIRNESS, AND EXPLAINABILITY AN APPLICATD et al.-.pdf"
+"Batch1",23,2,"Relevant: Relevant
+Justification: Paper integrates privacy, fairness, explainability in AI, aligning with ethical XAI criteria.
+Research type: Primary"
+"Batch1",23,3,"Relevant: Relevant
+Justification: Paper integrates privacy, fairness, explainability in AI, aligning with ethical XAI criteria.
+Research type: Primary"
+"Batch1",23,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary
+Dimensions discussed:
+Privacy, fairness, explainability"
+"Batch1",24,1,"2021-TRANSPARENCY AS DESIGN PUBLICITY EXPLAINING AND JUSTIFYING INSCRUTABLE ALGORITHMSM et al.-.pdf"
+"Batch1",24,2,"Relevant: Relevant
+Justification: Paper conceptualises algorithmic transparency, ethics, and justification.
+Research type: Primary, theoretical/conceptual work."
+"Batch1",24,3,"Relevant: Relevant
+Justification: Paper conceptualises algorithmic transparency, ethics, and justification.
+Research type: Primary, theoretical/conceptual work."
+"Batch1",24,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary conceptual
+Dimensions discussed:
+Transparency, ethics
+In comparison to post-hoc
+explanations of individual algorithmic decisions, “design publicity” meets a different demand (the demand for impersonal
+justification) of the explainee."
+"Batch1",25,1,"2022-ANTIDISCRIMINATION LAWS, ARTIFICIAL IN℡LIGENCE, AND GENDER BIAS A CASE STUDY IN NONMORTGAGE FINTECHS et al.-.pdf"
+"Batch1",25,2,"Relevant: Relevant
+Justification: Article investigates gender bias, antidiscrimination laws, AI, fintech lending. Addresses fairness, bias mitigation, and high-stakes financial domain.
+Research type: Primary + Case Study"
+"Batch1",25,3,"Relevant: Relevant
+Justification: Article investigates gender bias, antidiscrimination laws, AI, fintech lending; addresses fairness, bias mitigation, high-stakes financial domain.
+Research type: Primary + Case Study"
+"Batch1",25,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary case study
+Dimensions discussed:
+Fairness, bias"
+"Batch1",26,1,"2022-CHARGE PREDICTION MODELING WITH INTERPRETATION ENHANCEMENT DRIVEN BY DOUBLE-LAYER CRIMINAL SYSTEML et al.-.pdf"
+"Batch1",26,2,"Relevant: ""Relevant""
+Justification: ""Paper addresses interpretability in legal AI, a high-stakes domain.""
+Research type: ""Primary research article, empirical study."""
+"Batch1",26,3,"Relevant: ""Relevant""
+Justification: ""Paper addresses interpretable AI in law, a high-stakes domain.""
+Research type: ""Primary research article, empirical study."""
+"Batch1",26,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary empirical
+Dimensions discussed:
+Interpretability"
+"Batch1",27,1,"2022-COUNTERFACTUALS AND CAUSABILITY IN EXPLAINABLE ARTIFICIAL IN℡LIGENCE THEORY, ALGORITHMS, AND APPLICY et al.-.pdf"
+"Batch1",27,2,"Relevant: ""Relevant""
+Justification: Focuses on counterfactuals, causability, XAI ethics, high-stakes domains.
+Research type: ""Primary + systematic literature review"""
+"Batch1",27,3,"Relevant: ""Relevant""
+Justification: Article investigates counterfactuals, causability, XAI ethics, high-stakes contexts.
+Research type: ""Primary + systematic literature review"""
+"Batch1",27,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+XAI ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",28,1,"2022-DEEP FAIR MODELS FOR COMPLEX DATA GRAPHS LABELING AND EXPLAINABLE FACE RECOGNITIOND et al.-.pdf"
+"Batch1",28,2,"Relevant: Relevant
+Justification: Paper addresses algorithmic fairness, deep learning, and explainable AI.
+Research type: Primary, empirical study"
+"Batch1",28,3,"Relevant: Relevant
+Justification: Paper addresses algorithmic fairness, deep learning, and explainable AI.
+Research type: Primary, empirical study"
+"Batch1",28,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness, explainability"
+"Batch1",29,1,"2022-DEFINING AMIA'S ARTIFICIAL IN℡LIGENCE PRINCIPLESA et al.-.pdf"
+"Batch1",29,2,"Relevant: Relevant
+Justification: Addresses AI ethics, interpretability, bias, healthcare.
+Research type: Non-primary + conceptual/position paper"
+"Batch1",29,3,"Relevant: Relevant
+Justification: Defines ethical AI principles for healthcare.
+Research type: Non-primary + conceptual/position paper"
+"Batch1",29,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Governance
+Research type:
+Review
+Dimensions discussed:
+Ethics, interpretability, bias
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",30,1,"2022-DESIGNING AN INTERPRETABILITY-BASED MODEL TO EXPLAIN THE ARTIFICIAL IN℡LIGENCE ALGORITHMS IN HEALTHCM and H-.pdf"
+"Batch1",30,2,"Relevant: Relevant
+Justification: Addresses interpretability, ethics, high-stakes healthcare.
+Research type: Primary research, conceptual model development."
+"Batch1",30,3,"Relevant: Irrelevant
+Justification: Lacks explicit fairness/honesty focus.
+Research type: Primary research, model design."
+"Batch1",30,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, explainability"
+"Batch1",31,1,"2022-ENHANCED SURVIVAL PREDICTION USING EXPLAINABLE ARTIFICIAL IN℡LIGENCE IN HEART TRANSPLANTATIONP et al.-.pdf"
+"Batch1",31,2,"Relevant: ""Relevant""
+Justification: ""Paper discusses XAI for high-stakes clinical decision-making, including ethical implications and interpretability in heart transplantation.""
+Research type: ""Primary + empirical study"""
+"Batch1",31,3,"Relevant: ""Relevant""
+Justification: ""Paper discusses XAI, ethics, high-stakes healthcare, and predictive ML.""
+Research type: ""Primary + empirical study"""
+"Batch1",31,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Ethics, interpretability"
+"Batch1",32,1,"2022-ETHICAL TENSIONS IN APPLICATIONS OF AI FOR ADDRESSING HUMAN TRAFFICKING A HUMAN RIGHTS PERSPECTIVEJ et al.-.pdf"
+"Batch1",32,2,"Relevance: Irrelevant
+Justification: Focuses on AI ethics in human trafficking, not XAI fairness/honesty
+Research type: Non-primary + literature review "
+"Batch1",32,3,"Relevant: Irrelevant
+Justification: Focuses on AI ethics in human trafficking, not XAI fairness/honesty
+Research type: Non-primary + literature review"
+"Batch1",32,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch1",33,1,"2022-EVALUATION OF THE PREDICTIVE ABILITY AND USER ACCEPTANCE OF PANORAMIX 2.0, AN AI-BASED E-HEALTH TOOLS et al.-.pdf"
+"Batch1",33,2,"Relevant: Irrelevant
+Justification: Paper evaluates a specific AI-based e-health tool's predictive ability and user acceptance for cognitive impairment detection, not XAI ethics. While it mentions eXplicable AI (XAI) methodology for feature importance, its primary focus remains on the tool's performance and user perception, not theoretical or conceptual aspects of fairness, honesty, or ethics in XAI itself.
+Research type: Non-primary: Applied evaluation of a specific e-health tool."
+"Batch1",33,3,"Relevant: Irrelevant
+Justification: Paper evaluates a specific AI-based e-health tool's predictive ability and user acceptance for cognitive impairment detection, not XAI ethics. While it mentions eXplicable AI (XAI) methodology for feature importance, its primary focus remains on the tool's performance and user perception, not theoretical or conceptual aspects of fairness, honesty, or ethics in XAI itself.
+Research type: Non-primary: Applied evaluation of a specific e-health tool."
+"Batch1",33,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Does not discuss theoretical underpinnings"
+"Batch2",1,1,"Title"
+"Batch2",1,2,"Relevance"
+"Batch2",1,3,"Relevance (Tiny)"
+"Batch2",1,4,"Data"
+"Batch2",1,5,"Relevance - Reviewed"
+"Batch2",2,1,"2022-FAIR FAIR ADVERSARIAL INSTANCE RE-WEIGHTINGA et al.-.pdf"
+"Batch2",2,2,"Relevant: Relevant
+Justification: Article proposes method for fair AI, mitigating bias.
+Research type: Primary: Theoretical/Conceptual, Bias Mitigation"
+"Batch2",2,3,"Relevant: Relevant
+Justification: Article proposes method for fair AI, mitigating bias [1].
+Research type: Primary: Theoretical/Conceptual, Bias Mitigation"
+"Batch2",2,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias
+To the best of our knowledge, this is the first model that merges reweighting and adversarial approaches by means of a weighting function that can provide interpretable information about fairness of individual instances."
+"Batch2",3,1,"2022-Fairness-related performance and explainability effects in deep learning models for brain image analE et al.-.pdf"
+"Batch2",3,2,"Relevant: ""Relevant""
+Justification: ""Examines fairness, explainability, bias mitigation in AI healthcare""
+Research type: ""Primary”"
+"Batch2",3,3,"Relevant: ""Relevant""
+Justification: ""Examines fairness, explainability, bias mitigation in AI healthcare""
+Research type: ""Primary"""
+"Batch2",3,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Fairness, explainability, bias"
+"Batch2",4,1,"2022-From Features Engineering to Scenarios Engineering for Trustworthy AI I&I, C&C, and V&VX et al.-.pdf"
+"Batch2",4,2,"Relevant: ""Relevant""
+Justification: ""Addresses trustworthy AI, interpretability, reliability, and calibration.""
+Research type: ""Primary: Theoretical framework, conceptual."""
+"Batch2",4,3,"Relevant: ""Relevant""
+Justification: ""Paper introduces theoretical framework for trustworthy AI, focusing interpretability, reliability, calibration.""
+Research type: ""Primary: Theoretical framework, conceptual."""
+"Batch2",4,5,"Relevance: Relevant
+Domain/Sector:
+Public service
+Research type:
+Primary conceptual
+Dimensions discussed:
+Interpretability, reliability, calibration"
+"Batch2",5,1,"2022-GOVERNANCE OF CLINICAL AI APPLICATIONS TO FACILITATE SAFE AND EQUITABLE DEPLOYMENT IN A LARGE HEALTHF et al.-.pdf"
+"Batch2",5,2,"Relevant: Irrelevant
+Justification: Paper focuses on AI governance, not XAI fairness/ethics.
+Research type: Non-primary + case study"
+"Batch2",5,3,"Relevant: Irrelevant
+Justification: Paper details AI governance, not XAI fairness/ethics.
+Research type: Non-primary + case study"
+"Batch2",5,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Non-Primary case study
+Dimensions discussed:
+Lacks focus on fairness, ethics"
+"Batch2",6,1,"2022-INCORPORATING FAT AND PRIVACY AWARE AI MODELING APPROACHES INTO BUSINESS DECISION MAKING FRAMEWORKSD et al.-.pdf"
+"Batch2",6,2,"Relevant: ""Relevant""
+Justification: ""Paper integrates FAT principles into AI decision frameworks""
+Research type: ""Primary + conceptual, empirical"""
+"Batch2",6,3,"Relevant: ""Relevant""
+Justification: ""Paper integrates FAT principles into AI decision frameworks""
+Research type: ""Primary + conceptual, empirical"" ["
+"Batch2",6,4,"Systematic Literature Review: Incorporating FAT and Privacy-Aware AI Modelling
+
+Mapping the Field
+
+Core Focus: Researchers present a formal framework for building and evaluating AI systems that integrate Fairness, Accountability, and Transparency (FAT) principles. This framework specifically addresses the scant utilisation of such principles in business settings, despite their importance in AI model deployment.
+Key Contributions: The study develops and instantiates a FAT-based framework using a privacy-constrained dataset, demonstrating how these three dimensions can be balanced within a well-designed system. It highlights that explainable AI/ML systems need not negatively impact predictive performance.
+Methodological Approach: The methodology involves an iterative decision process, beginning with initial model selection, computing predictions, and then checking accountability, fairness, and transparency thresholds. Generalised Linear Models (GLMs) are preferred for their transparency and stability.
+Contextual Relevance: This work contributes to emerging AI policy perspectives globally, aiming to make AI and AI-based decisions more ethical, less controversial, and trustworthy.
+
+Clustering Sources
+
+FAT Integration: The article synthesises existing research by pointing out that while individual FAT elements (e.g., algorithmic bias reduction, explainability) receive attention, systematic work considering all three simultaneously remains limited. This paper bridges that gap by proposing a comprehensive FAT framework.
+Privacy Concerns: It aligns with emergent trends protecting individual privacy in machine learning, citing regulations like GDPR and CCPA. The researchers demonstrate a method that performs well on low-attribute datasets without external user attributes, addressing privacy concerns.
+Explainability Methods: The work discusses various explainability avenues, including linear methods, decision trees, and fuzzy inference. It builds upon these by using generalised linear models, which offer explainability, stability, and generalisability.
+Fairness Measurement: Current research often focuses on fairness as a trade-off with accuracy. This paper defines fairness as ensuring a lack of bias in model prediction, distinguishing between data bias and model bias, and acknowledges potential performance trade-offs.
+
+Critical Synthesis
+
+Addressing the ""Black Box"" Problem: The paper directly confronts the ""black box"" nature of many AI/ML systems, particularly neural networks, which are highly precise but difficult to explain. By focusing on GLMs, it offers a transparent alternative, contrasting with approaches that rely on local linear models to explain black-box models.
+Balancing FAT Dimensions: A key argument is that FAT principles can co-exist within a well-designed system without significant performance loss. This contradicts a common belief that explainable AI negatively impacts predictive accuracy. The iterative calibration process ensures acceptable performance across fairness, accountability, and transparency.
+Practical Application: The study instantiates its FAT framework in an affinity prediction scenario, which is critical for business decision-making, particularly where AI system conclusions require actionability and ethical consideration. This moves beyond theoretical discussions to a functional, evaluable model.
+Empirical Validation: Using a large, privacy-constrained dataset (Netflix Prize), the study empirically demonstrates that its FAT-based model can achieve high accuracy while maintaining transparency and addressing fairness. This provides a robust foundation for its claims.
+
+Research Gaps
+
+Domain Specificity: While the framework is generalisable, the paper acknowledges that specific metrics and calibration processes will differ across domains (e.g., text, image, geolocation analytics). Further research could explore these domain-specific adaptations.
+Trade-off Optimisation: The study indicates that achieving optimal coverage might require sacrificing other goals, highlighting the need for expert managerial input to define acceptable bounds. Future work could explore more dynamic optimisation strategies for these trade-offs.
+Long-term Impact: The paper focuses on the immediate performance and interpretability of FAT-enabled systems. Long-term societal impacts and user trust evolution in diverse high-stakes domains could be further investigated.
+
+Recommendations
+
+Seminal Authors: Shin and Park's work on FAT framework conceptualisation is foundational.
+Recent Key Works: Arrieta et al.'s meta-review of Explainable AI provides important context.
+Leading Journals: Decision Support Systems, Information Systems Research, and other journals focusing on AI ethics and information systems are highly relevant.
+AI decisions: ethical, transparent, accountable."
+"Batch2",6,5,"Relevance: Relevant
+Domain/Sector:
+Commerce
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, accountability, transparency"
+"Batch2",7,1,"2022-INFOGRAM AND ADMISSIBLE MACHINE LEARNINGS-.pdf"
+"Batch2",7,2,"Relevant: Relevant
+Justification: Paper develops XAI concepts for fairness, interpretability, high-stakes domains.
+Research type: Primary: Conceptual/Methodological"
+"Batch2",7,3,"Relevant: ""Relevant""
+Justification: ""Paper develops XAI concepts for fairness, interpretability, high-stakes domains.""
+Research type: ""Primary: Conceptual/Methodological"""
+"Batch2",7,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, interpretability"
+"Batch2",8,1,"2022-INFORMATION FUSION AS AN INTEGRATIVE CROSS-CUTTING ENABLER TO ACHIEVE ROBUST, EXPLAINABLE, AND TRUSTA et al.-.pdf"
+"Batch2",8,2,"Relevant: Relevant
+Justification: Article explores XAI, robustness, trustworthiness, and ethical/legal aspects in medical AI.
+Research type: Primary + Review"
+"Batch2",8,3,"Relevant: Relevant
+Justification: Article explores XAI, robustness, trustworthiness, and ethical/legal aspects in medical AI.
+Research type: Non-primary + Review"
+"Batch2",8,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Robustness, trustworthiness, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch2",9,1,"2022-MACHINE LEARNING IN MEDICINE SHOULD THE PURSUIT OF ENHANCED INTERPRETABILITY BE ABANDONEDC et al.-.pdf"
+"Batch2",9,2,"Relevant: Relevant
+Justification: Article discusses interpretability, ethics, accountability, bias in healthcare ML.
+Research type: Primary"
+"Batch2",9,3,"Relevant: Relevant
+Justification: Article explores interpretability, ethics, bias, accountability in ML healthcare
+Research type: Primary
+Justification: Conceptual work on ethical framing of interpretability in ML."
+"Batch2",9,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Interpretability, ethics, accountability, bias"
+"Batch2",10,1,"2022-ON THE ETHICAL AND EPISTEMOLOGICAL UTILITY OF EXPLICABLE AI IN MEDICINEC-.pdf"
+"Batch2",10,2,"Relevant: ""Relevant""
+Justification: ""Article explores ethical, epistemological utility of explicable AI in medicine, a high-stakes domain, aligning with SLRs focus on fairness, honesty, and accountability in XAI.""
+Research type: ""Primary"""
+"Batch2",10,3,"Relevant: ""Relevant""
+Justification: ""Article frames ethical, epistemological utility of explicable AI in healthcare, addressing accountability.""
+Research type: ""Primary"""
+"Batch2",10,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Fairness, honesty, accountability"
+"Batch2",11,1,"2022-Performance analysis of a DNN classifier for power system events using an interpretability methodO et al.-.pdf"
+"Batch2",11,2,"Relevant: Irrelevant
+Justification: Paper focuses on interpretability for performance, not fairness/ethics.
+Research type: Non-primary + technical performance"
+"Batch2",11,3,"Relevant: Irrelevant
+Justification: Paper focuses on technical interpretability, not fairness/ethics.
+Research type: Non-primary + technical performance"
+"Batch2",11,5,"Relevance: Irrelevant
+Domain/Sector:
+Energy
+Research type:
+Non-Primary
+Dimensions discussed:
+Lacks focus on fairness, ethics"
+"Batch2",12,1,"2022-PUTTING EXPLAINABLE AI IN CONTEXT INSTITUTIONAL EXPLANATIONS FOR MEDICAL AIM and J-.pdf"
+"Batch2",12,2,"Relevant: Relevant
+Justification: Paper provides conceptual framework for institutional explanations in medical AI, addressing epistemic risks and ethical considerations.
+Research type: Primary, conceptual/theoretical."
+"Batch2",12,3,"Relevant: Relevant
+Justification: Paper provides conceptual framework for institutional explanations in medical AI, addressing epistemic risks and ethical consideration.
+Research type: Primary, conceptual/theoretical."
+"Batch2",12,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics"
+"Batch2",13,1,"2022-REPRESENTATION OF LIBRARIES IN ARTIFICIAL IN℡LIGENCE REGULATIONS AND IMPLICATIONS FOR ETHICS AND PRAF-.pdf"
+"Batch2",13,2,"Relevant: ""Irrelevant""
+Justification: ""Focuses on library representation in AI regulation, not XAI fairness/ethics”
+Research type: ""Non-primary: Review"""
+"Batch2",13,3,"Relevant: ""Irrelevant""
+Justification: ""Focuses on library representation in AI regulation, not XAI fairness/ethics""
+Research type: ""Non-primary: Review"""
+"Batch2",13,5,"Relevance: Irrelevant
+Domain/Sector:
+Education
+Research type:
+Review
+Dimensions discussed:
+Lacks focus on fairness, ethics"
+"Batch2",14,1,"2022-RESPONSIBILITY BEYOND DESIGN PHYSICIANS' REQUIREMENTS FOR ETHICAL MEDICAL AIM et al.-.pdf"
+"Batch2",14,2,"Relevant: Relevant
+Justification: Explores ethical requirements for physicians using medical AI, focusing on forward-looking responsibilities, competencies, and accountability, particularly in healthcare.
+Research type: Non-primary + conceptual/review"
+"Batch2",14,3,"Relevant: Relevant
+Justification: Article explores ethical requirements, physician responsibilities for medical AI.
+Research type: Non-primary + conceptual/review"
+"Batch2",14,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Ethics, accountability
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch2",15,1,"2022-RESPONSIBLE AND REGULATORY CONFORM MACHINE LEARNING FOR MEDICINE A SURVEY OF CHALLENGES AND SOLUTIOE et al.-.pdf"
+"Batch2",15,2,"Relevant: Relevant
+Justification: Paper addresses ethical AI, fairness, and transparency in medical ML, a high-stakes domain, aligning with SLR criteria.
+Research type: Primary"
+"Batch2",15,3,"Relevant: Relevant
+Justification: Paper addresses ethical AI, fairness, and transparency in medical ML, a high-stakes domain, aligning with SLR criteria.
+Research type: Primary"
+"Batch2",15,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Ethics, fairness, transparency
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch2",16,1,"2022-TOWARD ACCOUNTABLE AND EXPLAINABLE ARTIFICIAL IN℡LIGENCE PART ONE THEORY AND EXAMPLESM and J-.pdf"
+"Batch2",16,2,"Relevant: Relevant
+Justification: Paper proposes AXAI framework for accountability, comprehensibility, predictive accuracy, and ethical considerations
+Research type: Primary, conceptual/methodological"
+"Batch2",16,3,"Relevant: Relevant
+Justification: Paper proposes AXAI framework for accountability, comprehensibility, predictive accuracy, and ethical considerations.
+Research type: Primary, conceptual/methodological"
+"Batch2",16,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Ethics, accountability
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch2",17,1,"2022-TOWARDS A MORE EVIDENCE-BASED RISK ASSESSMENT FOR PEOPLE IN THE CRIMINAL JUSTICE SYSTEM THE CASE OFS et al.-.pdf"
+"Batch2",17,2,"Relevant: Relevant
+Justification: Article discusses ethical concerns, bias, transparency, fairness in criminal justice AI.
+Research type: Primary research"
+"Batch2",17,3,"Relevant: Relevant
+Justification: Article discusses ethical concerns, bias, transparency, fairness in criminal justice AI.
+Research type: Primary research"
+"Batch2",17,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics, bias, transparency, fairness"
+"Batch2",18,1,"2022-WASSERSTEIN-BASED FAIRNESS INTERPRETABILITY FRAMEWORK FOR MACHINE LEARNING MODELSA et al.-.pdf"
+"Batch2",18,2,"Relevant: Relevant
+Justification: Paper introduces fairness interpretability framework for ML models.
+Research type: Primary, theoretical/conceptual"
+"Batch2",18,3,"Relevant: Relevant
+Justification: Paper introduces fairness interpretability framework for ML models.
+Research type: Primary, theoretical/conceptual"
+"Batch2",18,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, interpretability"
+"Batch2",19,1,"2023-A Stakeholder-Informed Ethical Framework to Guide Implementation of Suicide Risk Prediction Models DB and S-.pdf"
+"Batch2",19,2,"Relevant: ""Relevant""
+Justification: ""Framework addresses ethical implementation of AI in healthcare""
+Research type: ""Primary research, ethical framework development"""
+"Batch2",19,3,"Relevant: ""Relevant""
+Justification: ""Framework addresses ethical implementation of AI in healthcare""
+Research type: ""Primary research, ethical framework development"""
+"Batch2",19,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics"
+"Batch2",20,1,"2023-An Engineering View on Emotions and Speech From Analysis and Predictive Models to Responsible HumanC et al.-.pdf"
+"Batch2",20,2,"Relevant: Relevant
+Justification: Article discusses XAI ethics, privacy, fairness, and bias mitigation
+Research type: Primary + conceptual review"
+"Batch2",20,3,"Relevant: Relevant
+Justification: Article discusses XAI ethics, privacy, fairness, and bias mitigation.
+Research type: Primary + conceptual review"
+"Batch2",20,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Public policy
+Research type:
+Review
+Dimensions discussed:
+ethics, privacy, fairness, bias
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch2",21,1,"2023-CHATGPT AND ARTIFICIAL IN℡LIGENCE IN HOSPITAL LEVEL RESEARCH POTENTIAL, PRECAUTIONS, AND PROSPECTSH et al.-.pdf"
+"Batch2",21,2,"Relevant: ""Irrelevant""
+Justification: ""No XAI fairness focus""
+Research type: ""Non-primary: review"" "
+"Batch2",21,3,"Relevant: ""Irrelevant""
+Justification: ""Lacks XAI fairness focus""
+Research type: ""Non-primary: review"""
+"Batch2",21,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Lacks focus on fairness"
+"Batch2",22,1,"2023-COUNTERING RACIAL DISCRIMINATION IN ALGORITHMIC LENDING A CASE FOR MODEL-AGNOSTIC INTERPRETATION MES et al.-.pdf"
+"Batch2",22,2,"Relevant: Relevant
+Justification: Addresses racial discrimination, XAI methods, financial lending.
+Research type: Primary + empirical study"
+"Batch2",22,3,"Relevant: Relevant
+Justification: Addresses racial discrimination, XAI methods, financial lending.
+Research type: Primary + empirical study"
+"Batch2",22,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary empirical
+Dimensions discussed:
+Bias, ethics"
+"Batch2",23,1,"2023-DETECTING RACIAL INEQUALITIES IN CRIMINAL JUSTICE TOWARDS AN EQUITABLE DEEP LEARNING APPROACH FOR GR et al.-.pdf"
+"Batch2",23,2,"Relevant: Relevant
+Justification: Investigates ethical AI, fairness, bias mitigation in criminal justice.
+Research type: Primary, empirical methodology "
+"Batch2",23,3,"Relevant: Relevant
+Justification: Investigates ethical AI, fairness, bias mitigation in criminal justice.
+Research type: Primary, empirical methodology"
+"Batch2",23,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary empirical
+Dimensions discussed:
+Ethics, fairness, bias"
+"Batch2",24,1,"2023-EGALITARIAN MACHINE LEARNINGC et al.-.pdf"
+"Batch2",24,2,"Relevant: Relevant
+Justification: Explores fairness measures within machine learning, linking them to normative egalitarian principles. Paper discusses various fairness measures like 'fairness through unawareness', 'equalized odds', and 'counterfactual fairness', evaluating their effectiveness in different contexts. It addresses the ethical concerns arising from prediction-based decisions in modern life, aligning with the SLR's focus on theoretical/conceptual works on fairness and ethics in XAI. The paper also considers high-stakes domains indirectly through examples like graduate school admissions and loan applications.
+Research type: Primary"
+"Batch2",24,3,"Relevant: Relevant
+Justification: Explores machine learning fairness, normative theories, and bias mitigation.
+Research type: Primary"
+"Batch2",24,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary
+Dimensions discussed:
+Fairness, bias
+“counterfactual fairness,”
+which holds that a prediction about an individual is fair if it is the same in the actual world and any counterfactual world where the individual belongs to."
+"Batch2",25,1,"2023-Egalitarianism and Algorithmic FairnessS-.pdf"
+"Batch2",25,2,"Relevant: ""Relevant""
+Justification: ""Paper explores fairness, ethics, and egalitarianism in algorithmic classification.”
+Research type: ""Non-primary: Theoretical/conceptual paper."" "
+"Batch2",25,3,"Relevant: ""Relevant""
+Justification: ""Paper explores fairness, ethics, egalitarianism in algorithmic classification.""
+Research type: ""Non-primary: Theoretical/conceptual paper."""
+"Batch2",25,5,"Relevance: Relevant
+Domain/Sector:
+Decision-making
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics, fairness, egalitarianism = doctrine that everyone must have equal rights from birth.
+
+What does it mean for algorithmic classifications to be fair to different socially salient groups? According to classification parity criteria, what is required is equality across groups with respect to some performance measure such as error rates. Critics of classification parity object that classification parity entails that achieving fairness may require us to choose an algorithm that makes no group better off and some groups worse off than an alternative. In this article, I interpret the problem of algorithmic fairness as a case concerning the ethics of the distribution of algorithmic classifications across groups (as opposed to, e.g., the fairness of data collection)."
+"Batch2",26,1,"2023-ETHICAL CONSIDERATIONS FOR ARTIFICIAL IN℡LIGENCE IN MEDICAL IMAGING DEPLOYMENT AND GOVERNANCEJ et al.-.pdf"
+"Batch2",26,2,"Relevant: Relevant
+Justification: Explores ethical dimensions AI deployment medical imaging.
+Research type: Primary + Journal Article"
+"Batch2",26,3,"Relevant: Relevant
+Justification: Explores ethical AI deployment, medical imaging, governance.
+Research type: Primary + Journal Article"
+"Batch2",26,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Ethics"
+"Batch2",27,1,"2023-EXPL(AI)NED THE IMPACT OF EXPLAINABLE ARTIFICIAL IN℡LIGENCE ON USERS' INFORMATION PROCESSINGK et al.-.pdf"
+"Batch2",27,2,"Relevant: ""Relevant""
+Justification: ""Addresses XAI impact on user processing, bias, and ethics.""
+Research type: ""Primary empirical study."""
+"Batch2",27,3,"Relevant: ""Relevant""
+Justification: ""Examines XAI impact on user bias and decision-making, ethical implications.""
+Research type: ""Primary empirical study."""
+"Batch2",27,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary empirical
+Dimensions discussed:
+Bias, ethics"
+"Batch2",28,1,"2023-EXPLAINABLE DEEP REINFORCEMENT LEARNING STATE OF THE ART AND CHALLENGESG-.pdf"
+"Batch2",28,2,"Relevant: Irrelevant
+Justification: Focuses on technical XDRL, not ethics/fairness/honesty [1] [2] [3] [4].
+Research type: Non-primary: Technical Review"
+"Batch2",28,3,"Relevant: Irrelevant
+Justification: Focuses on technical XDRL, not ethics/fairness/honesty [1] [2].
+Research type: Non-primary: Technical Review"
+"Batch2",28,5,"Relevance: Irrelevant
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch2",29,1,"2023-Exploring the drivers of XAI-enhanced clinical decision support systems adoption Insights from a stM et al.-.pdf"
+"Batch2",29,2,"Relevant: Irrelevant
+Justification: Focuses on XAI CDSS adoption, not fairness/honesty
+Research type: Primary + empirical study"
+"Batch2",29,3,"Relevant: Irrelevant
+Justification: Focuses on XAI CDSS adoption, not fairness/honesty.
+Research type: Primary + empirical study "
+"Batch2",29,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness"
+"Batch2",30,1,"2023-Fair and Efficient Allocation of Scarce Resources Based on Predicted Outcomes Implications for HomeA et al.-.pdf"
+"Batch2",30,2,"Relevant: Relevant
+Justification: Addresses fairness, ethics, and bias mitigation in AI resource allocation.
+Research type: Primary, empirical study"
+"Batch2",30,3,"Relevant: Relevant
+Justification: Explores ethical dilemmas and fairness considerations in AI-driven resource allocation for homelessness.
+Research type: Primary, empirical study"
+"Batch2",30,5,"Relevance: Relevant
+Domain/Sector:
+Public service
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness, ethics, and bias"
+"Batch2",31,1,"2023-GUIDING PRINCIPLES TO ADDRESS THE IMPACT OF ALGORITHM BIAS ON RACIAL AND ETHNIC DISPARITIES IN HEALTM et al.-.pdf"
+"Batch2",31,2,"Relevant: Relevant
+Justification: Article directly addresses algorithmic bias, fairness, and equity in healthcare, a high-stakes domain. It presents a conceptual framework and guiding principles for mitigating bias across the algorithm's lifecycle. This aligns with the SLR's focus on theoretical/conceptual works on fairness and ethical framing of AI systems.
+Research type: Primary"
+"Batch2",31,3,"Relevant: Relevant
+Justification: Article directly addresses algorithmic bias, fairness, and equity in healthcare, a high-stakes domain. It presents a conceptual framework and guiding principles for mitigating bias across the algorithm's lifecycle. This aligns with the SLR's focus on theoretical/conceptual works on fairness and ethical framing of AI systems.
+Research type: Primary"
+"Batch2",31,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Bias, fairness"
+"Batch2",32,1,"2023-HOW AI DEVELOPERS CAN ASSURE ALGORITHMIC FAIRNESSK and H-.pdf"
+"Batch2",32,2,"Relevant: Relevant
+Justification: Focuses on algorithmic fairness in AI development.
+Research type: Primary, qualitative study"
+"Batch2",32,3,"Relevant: Relevant
+Justification: Focuses on algorithmic fairness, XAI, bias mitigation, accountability.
+Research type: Primary, qualitative study"
+"Batch2",32,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary qualitative
+Dimensions discussed:
+Fairness"
+"Batch2",33,1,"2023-HOW I WOULD HAVE BEEN DIFFERENTLY TREATED. DISCRIMINATION THROUGH THE LENS OF COUNTERFACTUAL FAIRNESM et al.-.pdf"
+"Batch2",33,2,"Relevant: ""Relevant""
+Justification: ""Paper proposes theoretical framework for discrimination in AI""
+Research type: ""Primary, theoretical/conceptual work"" "
+"Batch2",33,3,"Relevant: ""Relevant""
+Justification: ""Article proposes counterfactual condition for discrimination, relevant to AI fairness.”
+Research type: ""Primary, theoretical/conceptual work"""
+"Batch2",33,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness"
+"Batch3",1,1,"Title"
+"Batch3",1,2,"Relevance"
+"Batch3",1,3,"Relevance (Tiny)"
+"Batch3",1,4,"Data"
+"Batch3",1,5,"Relevance - Reviewed"
+"Batch3",2,1,"2023-Human performance consequences of normative and contrastive explanations An experiment in machine lD et al.-.pdf"
+"Batch3",2,2,"Relevant: Irrelevant
+
+Justification: Lacks explicit fairness/honesty/ethics focus.
+
+Research type: Primary"
+"Batch3",2,3,"Relevant: Irrelevant
+Justification: Lacks explicit fairness/honesty/ethics focus.
+Research type: Primary"
+"Batch3",2,5,"Relevance: Irrelevant
+Domain/Sector:
+Maintenance
+Research type:
+Primary
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch3",3,1,"2023-LEVERAGING RESPONSIBLE, EXPLAINABLE, AND LOCAL ARTIFICIAL IN℡LIGENCE SOLUTIONS FOR CLINICAL PUBLIC HJ et al.-.pdf"
+"Batch3",3,2,"Relevant: Relevant
+
+Justification: Paper addresses responsible, explainable AI, ethical challenges, global health context.
+
+Research type: Primary + Communication/Narrative Review/Qualitative Report"
+"Batch3",3,3,"Relevant: Relevant
+
+Justification: Paper addresses responsible, explainable AI, ethical challenges, global health context.
+
+Research type: Primary + Narrative Review/Qualitative Report"
+"Batch3",3,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review qualitative
+Dimensions discussed:
+Explainability, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",4,1,"2023-Machine learning based small bowel video capsule endoscopy analysis Challenges and opportunitiesH et al.-.pdf"
+"Batch3",4,2,"Relevant: Irrelevant
+
+Justification: Focuses on VCE analysis, not XAI ethics
+
+Research type: Non-primary: Survey/Review"
+"Batch3",4,3,"Relevant: Irrelevant
+
+Justification: Focuses on VCE analysis, not XAI ethics.
+
+Research type: Non-primary: Survey/Review"
+"Batch3",4,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Lacks focus on fairness, XAI, ethics"
+"Batch3",5,1,"2023-NAVIGATING THE ETHICAL AND PRIVACY CONCERNS OF BIG DATA AND MACHINE LEARNING IN DECISION MAKINGH-.pdf"
+"Batch3",5,2,"Relevant: Relevant
+
+Justification: Addresses ethical, privacy, fairness, transparency in high-stakes domain.
+
+Research type: Primary (Scoping Review)"
+"Batch3",5,3,"Relevant: Relevant
+
+Justification: Explores ethical, privacy, bias, accountability in ML/big data decision-making.
+
+Research type: Primary (Scoping Review)"
+"Batch3",5,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Ethics, privacy, fairness, transparency
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",6,1,"2023-ON CONVOLUTIONAL NEURAL NETWORKS FOR SELECTION INFERENCE REVEALING THE EFFECT OF PREPROCESSING ON MR and L-.pdf"
+"Batch3",6,2,"Relevant: ""Irrelevant""
+
+Justification: ""Fails XAI ethics/fairness criteria; focuses on technical performance""
+
+Research type: ""Primary, empirical study"""
+"Batch3",6,3,"Relevant: ""Irrelevant""
+
+Justification: ""Focuses on technical performance, lacks XAI ethics/fairness discussion"" 
+
+Research type: ""Primary, empirical study"""
+"Batch3",6,4,"Convolutional Neural Networks for Selection Inference: A Critical Review
+
+Mapping Field
+CNNs detect genomic selection footprints.
+Preprocessing critically shapes model learning.
+Models often mimic existing summary statistics.
+Interpretability tools reveal feature importance.
+
+Clustering Sources
+Early CNNs use human-crafted summary statistics.
+Recent deep learning applies directly to raw genomic data.
+Mini-CNN offers interpretability with high performance.
+Zero-padding influences learning, mimicking Watterson's theta.
+Row-sorting significantly impacts performance.
+
+Critical Synthesis
+CNNs show high accuracy in sweep detection.
+Performance often parallels Garud's H1 statistic.
+Preprocessing decisions create model bias.
+Complex models sometimes unnecessary for performance.
+Simpler architectures maintain comparable accuracy.
+
+Research Gaps
+Understanding novel pattern discovery remains elusive.
+Generalizing findings beyond hard sweeps needs exploration.
+Impact of variable mutation rates on zero-padding unclear.
+Optimal permutation-invariant architectures require study.
+
+Recommendations
+Focus on interpretable CNN architectures.
+Investigate diverse preprocessing strategies.
+Explore permutation-invariant networks.
+Utilize SHAP for feature importance.
+Consider PLOS Computational Biology for related work.
+CNNs offer powerful, yet complex, selection inference tools."
+"Batch3",6,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Lacks focus on fairness, ethics"
+"Batch3",7,1,"2023-SHOULD AI ALLOCATE LIVERS FOR TRANSPLANT PUBLIC ATTITUDES AND ETHICAL CONSIDERATIONSM et al.-.pdf"
+"Batch3",7,2,"Relevant: ""Relevant"" 
+
+Justification: ""Article explores AI ethics in high-stakes healthcare""
+
+Research type: ""Primary research, pilot survey"""
+"Batch3",7,3,"Relevant: ""Relevant""
+
+Justification: ""Explores AI ethics in high-stakes healthcare, public attitudes on AI allocation"" 
+
+Research type: ""Primary research, pilot survey"""
+"Batch3",7,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary qualitative
+Dimensions discussed:
+Ethics"
+"Batch3",8,1,"2023-The ethics of artificial intelligence, UNESCO and the African Ubuntu perspectiveD-.pdf"
+"Batch3",8,2,"Relevant: Relevant
+
+Justification: Explores AI ethics, Ubuntu's influence, and fairness concerns.
+
+Research type: Primary (conceptual paper)"
+"Batch3",8,3,"Relevant: Irrelevant
+
+Justification: Lacks XAI specificity; focuses on general AI ethics and cultural philosophy.
+
+Research type: Non-primary (conceptual review)"
+"Batch3",8,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Public policy
+Research type:
+Review
+Dimensions discussed:
+Ethics, fairness
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",9,1,"2023-THE USE OF RESPONSIBLE ARTIFICIAL IN℡LIGENCE TECHNIQUES IN THE CONTEXT OF LOAN APPROVAL PROCESSESE et al.-.pdf"
+"Batch3",9,2,"Relevant: ""Relevant""
+
+Justification: ""Focuses on explainability, fairness in high-stakes finance domain""
+
+Research type: ""Primary"""
+"Batch3",9,3,"Relevant: ""Relevant""
+
+Justification: ""Focuses on explainability, fairness in high-stakes finance domain"" 
+
+Research type: ""Primary"""
+"Batch3",9,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary
+Dimensions discussed:
+Ethics, explainability, fairness"
+"Batch3",10,1,"2023-UNRAVELING THE ETHICAL ENIGMA ARTIFICIAL IN℡LIGENCE IN HEALTHCAREM et al.-.pdf"
+"Batch3",10,2,"Relevant
+
+Explores ethical dilemmas, AI healthcare
+
+Primary: Review Article"
+"Batch3",10,3,"Article Relevance
+Relevant
+
+Justification for Inclusion
+Examines ethical challenges AI healthcare.
+
+Addresses privacy, trust, bias, accountability.
+
+Focuses high-stakes healthcare domain.
+
+Discusses explainable AI (XAI) importance.
+
+Research Type
+Primary: Review Article"
+"Batch3",10,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Privacy, bias, trust, accountability
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",11,1,"2023-Yet Another Impossibility Theorem in Algorithmic FairnessF-.pdf"
+"Batch3",11,2,"Relevant: ""Relevant""
+
+Justification: ""Paper addresses algorithmic fairness impossibility theorem.""
+
+Research type: ""Primary, theoretical/conceptual work."""
+"Batch3",11,3,"Relevant: ""Relevant""
+
+Justification: ""Paper presents theoretical impossibility theorem on algorithmic fairness criteria.""
+
+Research type: ""Primary, theoretical/conceptual work."""
+"Batch3",11,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness"
+"Batch3",12,1,"2024-A HUMAN-CENTERED APPROACH TO ACADEMIC PERFORMANCE PREDICTION USING PERSONALITY FACTORS IN EDUCATIONAM et al.-.pdf"
+"Batch3",12,2,"Relevant: ""Irrelevant""
+Justification: ""Focuses technical performance, lacks ethical framing""
+
+Research type: ""Non-primary: Technical performance study"""
+"Batch3",12,3,"Relevant: ""Irrelevant""
+Justification: ""Focuses technical performance, lacks ethical framing"" 
+
+Research type: ""Non-primary: Technical performance study"""
+"Batch3",12,5,"Relevance: Irrelevant
+Domain/Sector:
+Education
+Research type:
+Non-Primary performance study
+Dimensions discussed:
+Lacks focus on fairness, ethics"
+"Batch3",13,1,"2024-A_SURVEY_ON_LARGE_LANGUAGE_MODELS_FOR_CRITICAL_SOCIETAL_DOMAINS__FINANCE,_HEALTHCARE,_AND_LAW_(arXiv.pdf"
+"Batch3",13,2,"Relevant: ""Relevant"" 
+
+Justification: ""Survey explores LLMs in critical domains, addressing ethics."" 
+
+Research type: ""Primary research, survey on LLMs and ethics."""
+"Batch3",13,3,"Relevant: ""Relevant""
+
+Justification: ""Survey explores LLMs in critical domains, addressing ethics.""
+
+Research type: ""Primary research, survey on LLMs and ethics."""
+"Batch3",13,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review, finance, healthcare, law
+Research type:
+Review
+Dimensions discussed:
+Ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",14,1,"2024-ADAPTIVE BOOSTING WITH FAIRNESS-AWARE REWEIGHTING TECHNIQUE FOR FAIR CLASSIFICATIONX et al.-.pdf"
+"Batch3",14,2,"Relevant: ""Relevant""
+
+Justification: ""Addresses fairness in ML, proposes bias mitigation""
+
+Research type: ""Primary research"""
+"Batch3",14,3,"Relevant: ""Relevant""
+
+Justification: ""Addresses fairness in ML, proposes bias mitigation"" 
+
+Research type: ""Primary research"""
+"Batch3",14,5,"Relevance: Relevant
+Domain/Sector:
+Finance, Education
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias"
+"Batch3",15,1,"2024-AI-DRIVEN CLINICAL DECISION SUPPORT SYSTEMS AN ONGOING PURSUIT OF POTENTIALM and S-.pdf"
+"Batch3",15,2,"Relevant: Relevant
+
+Justification: Article explores AI-CDSS, addressing challenges like interpretability, bias, and ethical considerations in high-stakes healthcare.
+
+Research type: Primary + Review Article"
+"Batch3",15,3,"Relevant: Relevant
+
+Justification: Article explores AI-CDSS ethics, interpretability, bias in high-stakes healthcare.
+
+Research type: Primary + Review Article"
+"Batch3",15,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Interpretability, bias, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",16,1,"2024-ALGORITHMIC DECISION-MAKING, STATISTICAL EVIDENCE AND THE RULE OF LAWV-.pdf"
+"Batch3",16,2,"Relevance Assessment:
+Relevant
+
+Justification: Article directly addresses ethical implications of algorithmic decision-making, statistical evidence, and rule of law. It explores foundational unease regarding algorithmic decision-making in legal contexts, connecting it to statistical evidence skepticism and the concept of individualized justice. The paper critically evaluates epistemological and normative arguments against algorithmic decision-making, particularly concerning sensitivity and anti-arbitrariness, within high-stakes legal domains
+
+Research type: Primary, conceptual/theoretical work "
+"Batch3",16,3,"Relevance Assessment:
+Relevant
+
+Justification: Article examines algorithmic decision-making ethics in law. 
+
+Research type: Primary, conceptual/theoretical "
+"Batch3",16,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics"
+"Batch3",17,1,"2024-AN APPROACH TO INVESTIGATE FAIRNESS USING DOMINANCE-BASED ROUGH SETS ANALYSIS; HOW FAIR WERE THE COVIE and S-.pdf"
+"Batch3",17,2,"Relevant: ""Relevant""
+
+Justification: ""Investigates fairness in AI-driven decision-making, specifically UK COVID-19 restrictions, using DRSA methods. Focuses on equitable outcomes and bias detection. Aligns with high-stakes domain (public health) and ethical framing of AI systems."" 
+
+Research type: ""Primary research article"""
+"Batch3",17,3,"Relevant: ""Relevant""
+
+Justification: ""Article investigates fairness in data-driven decisions, specifically UK COVID-19 restriction allocations, a high-stakes domain. It employs Dominance-based Rough Sets Analysis (DRSA) to detect inconsistencies and potential biases, aligning with ethical framing and bias mitigation in AI/ML decision-support systems. The work is a primary research article, focusing on fairness conceptualisation through rule extraction and comparison.""
+
+Research type: ""Primary research article"""
+"Batch3",17,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Bias, ethics"
+"Batch3",18,1,"2024-AN ETHICAL ASSESSMENT OF PROFESSIONAL OPINIONS ON CONCERNS, CHANCES, AND LIMITATIONS OF THE IMPLEMENN et al.-.pdf"
+"Batch3",18,2,"Relevant: ""Relevant""
+
+Justification: ""Ethical assessment AI in geriatric care""
+
+Research type: ""Primary: Qualitative interviews"" "
+"Batch3",18,3,"Relevant: ""Relevant""
+
+Justification: ""Examines ethical concerns, chances, limitations of AI in geriatric care"" 
+
+Research type: ""Primary: Qualitative interviews"" "
+"Batch3",18,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary qualitative
+Dimensions discussed:
+Ethics"
+"Batch3",19,1,"2024-Article The Crystal Ball AI Predictive Analytics in Arbitration Navigating Promise, Pitfalls, andO-.pdf"
+"Batch3",19,2,"Relevant: Irrelevant
+
+Justification: Focuses on AI predictive analytics, not XAI ethics
+
+Research type: Non-primary + conceptual"
+"Batch3",19,3,"Relevant: Irrelevant
+
+Justification: Article lacks XAI ethics focus.
+
+Research type: Non-primary + conceptual"
+"Batch3",19,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Law
+Research type:
+Review
+Dimensions discussed:
+Bias, fairness, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",20,1,"2024-ARTIFICIAL IN℡LIGENCE AT THE BENCH LEGAL AND ETHICAL CHALLENGES OF INFORMING-OR MISINFORMING-JUDICID and N-.pdf"
+"Batch3",20,2,"Relevant: ""Relevant""
+
+Justification: ""Article explores ethical challenges and safeguards for GenAI in law, aligning with high-stakes domain ethics and accountability."" 
+
+Research type: ""Primary"""
+"Batch3",20,3,"Relevant: ""Relevant""
+
+Justification: ""Examines GenAI ethics, fairness, accountability in high-stakes legal domain.""
+
+Research type: ""Primary: Conceptual/Empirical Synthesis"" "
+"Batch3",20,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics, fairness"
+"Batch3",21,1,"2024-BALANCING PERFORMANCE AND EXPLAINABILITY IN ACADEMIC DROPOUT PREDICTIONA et al.-.pdf"
+"Batch3",21,2,"Relevant: ""Relevant""
+
+Justification: ""Study addresses XAI fairness, ethics, high-stakes domain""
+
+Research type: ""Primary research: empirical study"""
+"Batch3",21,3,"Relevant: ""Relevant"" 
+
+Justification: ""Addresses XAI fairness, ethics in high-stakes education"" 
+
+Research type: ""Primary research: empirical study"" "
+"Batch3",21,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness, bias"
+"Batch3",22,1,"2024-Can Large Language Models Assess Personality From Asynchronous Video Interviews A Comprehensive EvaT et al.-.pdf"
+"Batch3",22,2,"Relevant: Irrelevant
+
+Justification: Focuses on LLM personality assessment, not XAI ethics.
+
+Research type: Non-primary + Empirical study"
+"Batch3",22,3,"Relevant: Irrelevant
+
+Justification: Focuses on LLM personality assessment, not XAI ethics.
+
+Research type: Non-primary + Empirical study"
+"Batch3",22,5,"Relevance: Irrelevant
+Domain/Sector:
+Public policy
+Research type:
+Primary empirical
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch3",23,1,"2024-CHALLENGES FOR AUGMENTING IN℡LIGENCE IN CARDIAC IMAGINGP et al.-.pdf"
+"Batch3",23,2,"Relevant: Irrelevant
+
+Justification: Focuses AI challenges, not XAI ethics.
+
+Research type: Non-primary + Review"
+"Batch3",23,3,"Relevant: Irrelevant
+
+Justification: Article discusses AI challenges, not XAI ethics.
+
+Research type: Non-primary + Review"
+"Batch3",23,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Non-Primary review
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch3",24,1,"2024-DEVELOPING A FAIR AND INTERPRETABLE REPRESENTATION OF THE CLOCK DRAWING TEST FOR MITIGATING LOW EDUCJ et al.-.pdf"
+"Batch3",24,2,"Relevant: ""Relevant""
+
+Justification: ""Addresses fairness, bias mitigation, high-stakes healthcare"" 
+
+Research type: ""Primary"" "
+"Batch3",24,3,"Relevant: ""Relevant""
+
+Justification: ""Addresses XAI fairness, bias mitigation, healthcare context"" 
+
+Research type: ""Primary"""
+"Batch3",24,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Fairness, bias"
+"Batch3",25,1,"2024-Embedding AI ethics into the design and use of computer vision technology for consumer’s behaviour uS et al.-.pdf"
+"Batch3",25,2,"Relevant: Relevant
+
+Justification: Explores AI ethics, fairness, explainability, retail context 
+
+Research type: Primary + Journal Article "
+"Batch3",25,3,"Relevant: Relevant
+
+Justification: Explores AI ethics, fairness, explainability, retail context.
+
+Research type: Primary + Journal Article"
+"Batch3",25,5,"Relevance: Relevant
+Domain/Sector:
+Retail
+Research type:
+Primary
+Dimensions discussed:
+Ethics, fairness, bias"
+"Batch3",26,1,"2024-EMPOWERING HEALTH CARE CONSUMERS & UNDERSTANDING PATIENTS' PERSPECTIVES ON AI INTEGRATION IN ONCOLOGW et al.-.pdf"
+"Batch3",26,2,"Relevant: Irrelevant
+
+Justification: Focuses on general AI, not XAI specifically.
+
+Research type: Non-primary: literature review"
+"Batch3",26,3,"Relevant: Irrelevant
+
+Justification: Focuses on general AI ethics, not XAI specifically.
+
+Research type: Non-primary: literature review "
+"Batch3",26,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch3",27,1,"2024-ENHANCING FAIRNESS IN CREDIT ASSESSMENT MITIGATION STRATEGIES AND IMPLEMENTATIONM and M-.pdf"
+"Batch3",27,2,"Relevant: ""Relevant""
+
+Justification: ""Addresses fairness, bias mitigation, XAI in finance"" 
+
+Research type: ""Primary research; experimental evaluation"""
+"Batch3",27,3,"Relevant: ""Relevant""
+
+Justification: ""Paper addresses fairness, bias mitigation, XAI in finance""
+
+Research type: ""Primary research; experimental evaluation"""
+"Batch3",27,5,"Relevance: Relevant
+Domain/Sector:
+Finance
+Research type:
+Primary experimental
+Dimensions discussed:
+Fairness, bias"
+"Batch3",28,1,"2024-Ethical and legal challenges of AI in marketing an exploration of solutionsD and N-.pdf"
+"Batch3",28,2,"Relevant: Relevant
+
+Justification: Explores ethical/legal AI challenges in marketing, including bias, privacy, and accountability.
+
+Research type: Primary, conceptual review"
+"Batch3",28,3,"Relevant: Irrelevant
+
+Justification: Lacks XAI focus, broadly discusses AI ethics in marketing.
+
+Research type: Non-primary, literature review "
+"Batch3",28,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Marketing
+Research type:
+Review
+Dimensions discussed:
+Ethics, bias
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch3",29,1,"2024-ETHICAL IMPLICATIONS OF AI-DRIVEN CLINICAL DECISION SUPPORT SYSTEMS ON HEALTHCARE RESOURCE ALLOCATIOC and C-.pdf"
+"Batch3",29,2,"Relevant: Relevant
+
+Justification: Explores ethical implications of AI-CDSS in healthcare resource allocation, focusing on transparency, equity, and accountability.
+
+Research type: Primary (Qualitative Study)"
+"Batch3",29,3,"Relevant: Relevant
+
+Justification: Explores ethical implications AI-CDSS, healthcare resource allocation, XAI principles.
+
+Research type: Primary (Qualitative Study)"
+"Batch3",29,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary qualitative
+Dimensions discussed:
+Transparency, accountability"
+"Batch3",30,1,"2024-ETHICAL TRADE-OFFS IN AI FOR MENTAL HEALTHS-.pdf"
+"Batch3",30,2,"Relevant: ""Relevant""
+
+Justification: ""Explores ethical trade-offs AI in mental health, XAI, fairness, high-stakes domain"" 
+
+Research type: ""Primary + Conceptual"""
+"Batch3",30,3,"Relevant: Relevant
+
+Justification: Explores ethical trade-offs AI in mental health, XAI, fairness, high-stakes domain.
+
+Research type: Primary + Conceptual"
+"Batch3",30,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics, fairness"
+"Batch3",31,1,"2024-ETHICS(S) OF ARTIFICIAL IN℡LIGENCE AND LAW. CONSIDERATIONS ON THE LIMITS AND CONTAINMENT OF TECHNOLOF-.pdf"
+"Batch3",31,2,"Relevant
+
+Justification: Paper discusses AI ethics, principles, and legal frameworks, aligning with theoretical/conceptual works on fairness and ethics of AI. 
+
+Research type: Non-primary, conceptual review"
+"Batch3",31,3,"Relevant
+
+Justification: Explores AI ethics, principles, and legal frameworks.
+
+Research type: ""Non-primary, conceptual review"" "
+"Batch3",31,5,"Relevance: Irrelevant
+Domain/Sector:
+Governance
+Research type:
+Review
+Dimensions discussed:
+Not in English"
+"Batch3",32,1,"2024-EVALUATING THE ETHICS OF MACHINES ASSESSING HUMANSI-.pdf"
+"Batch3",32,2,"Relevant: Relevant
+
+Justification: Addresses AI ethics, algorithmic decision-making, fairness, explainability.
+
+Research type: Non-primary + Teaching Case"
+"Batch3",32,3,"Relevant: Relevant
+
+Justification: Addresses AI ethics, algorithmic decision-making, fairness, explainability.
+
+Research type: Non-primary + Teaching Case "
+"Batch3",32,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary
+Dimensions discussed:
+Ethics, fairness"
+"Batch3",33,1,"2024-EXPLAINABLE ARTIFICIAL IN℡LIGENCE (XAI)-FROM THEORY TO METHODS AND APPLICATIONSE et al.-.pdf"
+"Batch3",33,2,"Relevant: Relevant
+Justification: Comprehensive XAI overview, ethical framing, bias mitigation
+
+Research type: Primary review"
+"Batch3",33,3,"Relevant: Relevant
+
+This article is relevant to ethical considerations within Explainable Artificial Intelligence (XAI). It thoroughly addresses fairness, honesty, and accountability, particularly within high-stakes domains. The work provides a comprehensive review, grounding its discussion in theoretical and conceptual frameworks, while also examining practical applications and challenges related to bias mitigation and trust. It avoids purely technical discussions without ethical grounding, aligning well with the specified inclusion criteria."
+"Batch3",33,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Ethics, bias
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION
+
+Read “Lipton”
+
+E. S. Ortigossa, T. Gonçalves and L. G. Nonato, ""EXplainable Artificial Intelligence (XAI)—From Theory to Methods and Applications,"" in IEEE Access, vol. 12, pp. 80799-80846, 2024, doi: 10.1109/ACCESS.2024.3409843."
+"Batch4",31,1,"Title"
+"Batch4",31,2,"Relevance"
+"Batch4",31,3,"Relevance (Tiny)"
+"Batch4",31,4,"Data"
+"Batch4",31,5,"Relevance - Reviewed"
+"Batch4",32,1,"2024-EXPLAINABLE ARTIFICIAL IN℡LIGENCE MODEL FOR PREDICTIVE MAINTENANCE IN SMART AGRICULTURAL FACILITIESM et al.-.pdf"
+"Batch4",32,2,"Relevant: Irrelevant
+
+Justification: Lacks explicit fairness/honesty focus
+
+Research type: Non-primary + literature review"
+"Batch4",32,3,"Relevant: Irrelevant
+
+Justification: Lacks explicit fairness/honesty focus 
+
+Research type: Non-primary + literature review"
+"Batch4",32,5,"Relevance: Irrelevant
+Domain/Sector:
+Maintenance
+Research type:
+Primary
+Dimensions discussed:
+Lacks focus on fairness, honesty"
+"Batch4",33,1,"2024-FAIR AND TRANSPARENT STUDENT ADMISSION PREDICTION USING MACHINE LEARNING MODELSG et al.-.pdf"
+"Batch4",33,2,"Relevant: Relevant
+
+Justification: Explores fairness, transparency, ML in high-stakes domain.
+
+Research type: Primary"
+"Batch4",33,3,"Relevant: Relevant
+
+Justification: Explores fairness, transparency, ML in high-stakes domain.
+
+Research type: Primary"
+"Batch4",33,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary
+Dimensions discussed:
+Fairness, transparency"
+"Batch4",34,1,"2024-FRAMEWORK FOR HUMAN-XAI SYMBIOSIS EXTENDED SELF FROM THE DUAL-PROCESS THEORY PERSPECTIVEY et al.-.pdf"
+"Batch4",34,2,"Relevant: Irrelevant
+
+Justification: Focuses on cognitive processes, not fairness/honesty.
+
+Research type: Primary theoretical"
+"Batch4",34,3,"Relevant: Irrelevant
+
+Justification: Focuses on cognitive processes, not fairness/honesty.
+
+Research type: Primary theoretical"
+"Batch4",34,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Review
+Research type:
+Review
+Dimensions discussed:
+Fairness, bias
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch4",35,1,"2024-GENERATIVE AI IN HEALTHCARE AN IMPLEMENTATION SCIENCE INFORMED TRANSLATIONAL PATH ON APPLICATION, IS-.pdf"
+"Batch4",35,2,"Relevant: Irrelevant
+
+Justification: Focuses on implementation, not XAI ethics.
+
+Research type: Non-primary + conceptual overview"
+"Batch4",35,3,"Relevant: Irrelevant
+
+Justification: Article primarily focuses on generative AI implementation and applications in healthcare, not XAI ethics. While it mentions ethical concerns and governance, it lacks specific theoretical or conceptual depth on explainable AI's fairness or honesty. The paper is a broad overview of generative AI in healthcare, not a focused study on XAI's ethical framing or bias mitigation within explainable systems.
+
+Research type: Non-primary + conceptual overview"
+"Batch4",35,5,"Relevance: Irrelevant
+Domain/Sector:
+Healthcare
+Research type:
+Non-Primary
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch4",36,1,"2024-HOW COUNTERFACTUAL FAIRNESS MODELLING IN ALGORITHMS CAN PROMOTE ETHICAL DECISION-MAKINGL and D-.pdf"
+"Batch4",36,2,"Relevant: Relevant
+
+Justification: Counterfactual fairness modelling promotes ethical AI decision-making.
+
+Research type: Primary (Experimental Study)"
+"Batch4",36,3,"Relevant: Relevant
+
+Justification: Counterfactual fairness modelling promotes ethical AI decision-making.
+
+Research type: Primary (Experimental Study)"
+"Batch4",36,5,"Relevance: Relevant
+Domain/Sector:
+Decision making
+Research type:
+Primary experimental
+Dimensions discussed:
+Fairness, bias, ethics"
+"Batch4",37,1,"2024-HOW TO MITIGATE THE RISKS OF DEPLOYMENT OF ARTIFICIAL IN℡LIGENCE IN MEDICINES et al.-.pdf"
+"Batch4",37,2,"Relevant: ""Relevant""
+
+Justification: ""Focuses on mitigating AI risks, including bias, accountability, ethics in healthcare""
+
+Research type: ""Primary Review"""
+"Batch4",37,3,"Relevant: ""Relevant""
+
+Justification: ""Article addresses AI ethics, bias, accountability in healthcare"" 
+
+Research type: ""Primary Review Article"""
+"Batch4",37,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Bias, accountability, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch4",38,1,"2024-IMPROVING ACADEMIC ADVISING IN ENGINEERING EDUCATION WITH MACHINE LEARNING USING A REAL-WORLD DATASEM et al.-.pdf"
+"Batch4",38,2,"Relevant: Irrelevant
+
+Justification: Focuses on ML performance; lacks XAI ethics.
+
+Research type: Non-primary + applied ML study"
+"Batch4",38,3,"Relevant: Irrelevant
+
+Justification: Article focuses on ML performance, not XAI ethics.
+
+Research type: Non-primary + applied ML study"
+"Batch4",38,5,"Relevance: Irrelevant
+Domain/Sector:
+Education
+Research type:
+Primary empirical
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch4",39,1,"2024-Improving Trust in AI with Mitigating Confirmation Bias Effects of Explanation Type and Debiasing ST and S-.pdf"
+"Batch4",39,2,"Relevant: Relevant
+
+Justification: Study mitigates bias in XAI decision-making 
+
+Research type: Primary"
+"Batch4",39,3,"Relevant: Relevant
+
+Justification: Study mitigates cognitive bias in XAI decision-making 
+
+Research type: Primary"
+"Batch4",39,5,"Relevance: Relevant
+Domain/Sector:
+Decision-making
+Research type:
+Primary
+Dimensions discussed:
+Bias"
+"Batch4",40,1,"2024-JUST ACCURACY PROCEDURAL FAIRNESS DEMANDS EXPLAINABILITY IN AI-BASED MEDICAL RESOURCE ALLOCATIONSJ et al.-.pdf"
+"Batch4",40,2,"Relevant: ""Relevant""
+
+Justification: ""Paper addresses XAI, fairness, and high-stakes healthcare.""
+
+Research type: ""Primary research, conceptual/ethical analysis."""
+"Batch4",40,3,"Relevant: ""Relevant""
+
+Justification: ""Paper addresses XAI, fairness, healthcare, accountability."" 
+
+Research type: ""Primary research, conceptual/ethical analysis."""
+"Batch4",40,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias, accountability"
+"Batch4",41,1,"2024-LARGE LANGUAGE MODELS IN MEDICAL AND HEALTHCARE FIELDS APPLICATIONS, ADVANCES, AND CHALLENGESD and S-.pdf"
+"Batch4",41,2,"Relevant: Relevant
+
+Justification: Article directly addresses fairness, bias, and accountability in high-stakes healthcare AI.
+
+Research type: Non-primary + Survey"
+"Batch4",41,3,"Relevant: Relevant
+
+Justification: Survey addresses LLM fairness, bias, accountability in healthcare.
+
+Research type: Non-primary + Survey"
+"Batch4",41,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Fairness, bias, accountability
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch4",42,1,"2024-LOOKAHEAD_COUNTERFACTUAL_FAIRNESS_(arXiv).pdf"
+"Batch4",42,2,"Relevant: Relevant
+
+Justification: Addresses fairness, ML predictions, and societal impact.
+
+Research type: Primary"
+"Batch4",42,3,"Relevant: Relevant
+
+Justification: Addresses fairness and ML predictions in high-stakes domains.
+
+Research type: Primary"
+"Batch4",42,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary
+Dimensions discussed:
+Fairness"
+"Batch4",43,1,"2024-PERSPECTIVES OF ONCOLOGISTS ON THE ETHICAL IMPLICATIONS OF USING ARTIFICIAL IN℡LIGENCE FOR CANCER CAA et al.-.pdf"
+"Batch4",43,2,"Relevant: Relevant
+
+Justification: Explores ethical implications AI use, specifically explainability, bias, and consent, within healthcare.
+
+Research type: Primary "
+"Batch4",43,3,"Relevant: Relevant
+
+Justification: Explores ethical implications of AI use, specifically explainability, bias, and patient consent, within cancer care, a high-stakes domain.
+
+Research type: Primary"
+"Batch4",43,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Ethics, explainability, bias"
+"Batch4",44,1,"2024-PHYSICIANS' ETHICAL CONCERNS ABOUT ARTIFICIAL IN℡LIGENCE IN MEDICINE A QUALITATIVE STUDY THE FINAF et al.-.pdf"
+"Batch4",44,2,"Relevant: Relevant
+
+Justification: Explores ethical AI in healthcare 
+
+Research type: Primary qualitative study"
+"Batch4",44,3,"Relevant: Relevant
+
+Justification: Explores AI ethics, decision-making, and healthcare
+
+Research type: Primary qualitative study "
+"Batch4",44,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary qualitative
+Dimensions discussed:
+Ethics"
+"Batch4",45,1,"2024-PRECOF COUNTERFACTUAL EXPLANATIONS FOR FAIRNESSS et al.-.pdf"
+"Batch4",45,2,"Relevant: ""Relevant""
+
+Justification: ""Paper aligns with XAI fairness criteria"" 
+
+Research type: ""Primary research article"""
+"Batch4",45,3,"Relevant: ""Relevant""
+
+Justification: ""Paper explores XAI fairness, bias mitigation"" 
+
+Research type: ""Primary research article"" "
+"Batch4",45,4,"PreCoF: Counterfactual Explanations for Fairness – Systematic Review
+
+Mapping the field
+
+Core Problem: Artificial Intelligence (AI) increasingly makes high-stakes decisions, amplifying inherent dataset biases. A universal fairness metric lacks consensus, necessitating transparency to understand model decisions.
+Proposed Solution: PreCoF (Predictive Counterfactual Fairness) integrates Explainable AI (XAI) with fairness research. It uses counterfactual explanations to detect both explicit and implicit bias.
+Counterfactual Explanations: These identify minimal changes to a data instance to alter its classification outcome. PreCoF applies this to sensitive groups, assessing attributes that, when changed to default values, cause a class change.
+Bias Detection: PreCoF identifies attributes disproportionately present in explanations for protected groups versus unprotected groups. This aids policymakers in determining if discrimination is justified or requires model modification.
+Explicit Bias: Occurs when a model directly uses a sensitive attribute. PreCoF identifies this by seeking counterfactual explanations solely involving the sensitive attribute.
+Implicit Bias: Arises when a model uses attributes correlated with sensitive ones, leading to disadvantage for protected groups, even without direct use of the sensitive attribute. PreCoF detects this after removing the sensitive attribute from the dataset before model training.
+
+Clustering sources
+
+Foundational XAI: Counterfactual explanations form a key class of XAI methods. This aligns with broader XAI goals of transparency and understanding model decisions.
+Fairness Metrics Landscape: The paper positions PreCoF among various fairness metrics like individual fairness, demographic parity, equalized odds, and Counterfactual Fairness. It highlights the limitations of these metrics, such as mutual incompatibility or difficulty in defining similarity for individual fairness.
+Critique of 'Fairness Through Unawareness': The paper discusses 'fairness through unawareness' (Pedreshi et al., 2008), which involves removing sensitive attributes. However, it argues this is often insufficient due to proxy variables (P.T. Kim, 2017). PreCoF directly addresses this by detecting implicit bias arising from such correlations.
+Contextual Fairness: The work aligns with the view that fairness is context-dependent, requiring human judgment rather than purely automated solutions (Wachter et al., 2021). PreCoF provides insights to facilitate these discussions.
+
+Critical synthesis
+
+Convergence with XAI Transparency: PreCoF directly addresses the call for greater transparency in fairness by linking XAI with fairness concerns. This echoes Rudin et al. (2018) and Wachter et al. (2021) on the need for explanations in high-stakes decisions.
+Addressing Limitations of Existing Metrics: While other metrics like demographic parity detect outcome disparities, they often fail to explain why discrimination occurs. PreCoF's strength lies in identifying the specific attributes driving these disparities, offering actionable insights for policymakers.
+Distinction from Causal Counterfactual Fairness: The paper differentiates PreCoF from Counterfactual Fairness (Kusner et al., 2017), noting that PreCoF does not require untestable assumptions about causal graphs or rely on distance metrics. Instead, it focuses on the actual explanations of decisions.
+Practical Application: The paper provides empirical evidence using datasets like Adult Income, Catalonia Juvenile, and Student Performance, demonstrating PreCoF's ability to detect both explicit and implicit biases. For instance, in the Adult Income dataset, 'marital status' disproportionately influenced outcomes for women, revealing implicit bias.
+Policy Relevance: PreCoF's output is not a definitive judgment but a tool for policymakers to engage in transparent debate about whether observed discrimination is justified or requires model adjustment.
+
+Research gaps
+
+Generalizability of Findings: The metric's reliability depends on sufficiently large sensitive groups in the test set. Small or imbalanced datasets could limit its applicability.
+Complexity of Counterfactuals: Current focus is on unary changes (single attribute changes). Future research could explore changes involving multiple attributes.
+Focus on Rejected Instances: The study primarily examines individuals with undesirable outcomes. Investigating misclassified rejected individuals could provide additional insights for model improvement.
+Dataset Scope: The current work is limited to tabular datasets. Extending PreCoF to text and behavioral datasets presents a future research avenue, given their sparsity and potentially less intuitive proxy attributes.
+
+Recommendations
+
+Seminal Authors: Wachter, Mittelstadt, and Russell for contextual fairness; Rudin, Wang, and Coker for transparency in AI; Kusner et al. for Counterfactual Fairness.
+Recent Key Works: Sharma et al. (2019) for CERTIFAI; Sokol et al. (2019) for using counterfactuals to check individual fairness; Yeom and Tschantz (2021) for avoiding disparity amplification.
+Leading Journals: Artificial Intelligence and Law, Computer Law & Security Review, Proceedings of the ACM Conference on Fairness, Accountability, and Transparency.
+PreCoF offers transparent insights into AI bias for policy decisions."
+"Batch4",45,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary
+Dimensions discussed:
+Fairness, bias"
+"Batch4",46,1,"2024-Real Estate Insights Establishing transparency – setting AI standards in property valuationK-.pdf"
+"Batch4",46,2,"Relevant: Relevant
+
+Justification: Article discusses XAI principles, ethics, and accountability in property valuation.
+
+Research type: Non-primary: Viewpoint"
+"Batch4",46,3,"Relevant: Relevant
+
+Justification: Discusses XAI ethics, fairness, accountability in high-stakes domain.
+
+Research type: Non-primary: Viewpoint"
+"Batch4",46,5,"Relevance: Irrelevant
+Domain/Sector:
+Finance
+Research type:
+Non-Primary viewpoint
+Dimensions discussed:
+Viewpoint, few references (2)"
+"Batch4",47,1,"2024-Responsible AI for cardiovascular disease detection Towards a privacy-preserving and interpretableM et al.-.pdf"
+"Batch4",47,2,"Relevant: Relevant
+
+Justification: Paper addresses responsible AI, privacy, and interpretability in healthcare.
+
+Research type: Primary + Journal Article"
+"Batch4",47,3,"Relevant: Relevant
+
+Justification: Paper addresses responsible AI, privacy, interpretability in healthcare.
+
+Research type: Primary + Journal Article"
+"Batch4",47,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Privacy, interpretability"
+"Batch4",48,1,"2024-Shaping the future of healthcare in British Columbia Establishing provincial clinical governance foA et al.-.pdf"
+"Batch4",48,2,"Relevant: Irrelevant
+
+Justification: Focuses on AI governance, not XAI fairness.
+
+Research type: Non-primary + conceptual"
+"Batch4",48,3,"Relevant: Irrelevant
+
+Justification: Focuses on general AI governance, not XAI ethics.
+
+Research type: Non-primary + conceptual"
+"Batch4",48,5,"Relevance: Relevant
+Domain/Sector:
+Governance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, bias"
+"Batch4",49,1,"2024-THE ALTAI CHECKLIST AS A TOOL TO ASSESS ETHICAL AND LEGAL IMPLICATIONS FOR A TRUSTWORTHY AI DEVELOPMA et al.-.pdf"
+"Batch4",49,2,"Relevant: Relevant
+
+Justification: Article examines ALTAI checklist in education, addressing ethical and legal implications for trustworthy AI, fairness, and accountability in a high-stakes domain (education). It specifically focuses on an AI system for student performance prediction (AI4SPP), which is a predictive/decision-support system. The paper is a peer-reviewed journal article, published in English in 2024.
+
+Research type: Primary"
+"Batch4",49,3,"Relevant: Relevant
+
+Justification: Article applies ALTAI checklist to AI in education, addressing fairness, ethics, accountability, and XAI. It examines a predictive AI system (AI4SPP) in a high-stakes domain.
+
+Research type: Primary"
+"Batch4",49,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary
+Dimensions discussed:
+Fairness, ethics, accountability"
+"Batch4",50,1,"2024-THE MEDICINE REVOLUTION THROUGH ARTIFICIAL IN℡LIGENCE ETHICAL CHALLENGES OF MACHINE LEARNING ALGORIM et al.-.pdf"
+"Batch4",50,2,"Relevant: Relevant
+
+Justification: Explores AI ethics, bias, transparency in medicine.
+
+Research type: Non-primary + Review"
+"Batch4",50,3,"Relevant: Relevant
+
+Justification: Article reviews AI ethics in healthcare.
+
+Research type: Non-primary + Review"
+"Batch4",50,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector:
+Healthcare
+Research type:
+Review
+Dimensions discussed:
+Ethics, bias, transparency
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch4",51,1,"2024-TOO FAR AWAY FROM THE JOB MARKET – SAYS WHO LINGUISTICALLY ANALYZING RATIONALES FOR AI-BASED DECISIA-.pdf"
+"Batch4",51,2,"Relevant: ""Relevant""
+
+Justification: ""Paper explores AI explainability, fairness, public administration, high-stakes domain.""
+
+Research type: ""Primary"""
+"Batch4",51,3,"Relevant: ""Relevant""
+
+Justification: ""Article examines AI explainability ethics in public services"".
+
+Research type: ""Primary"""
+"Batch4",51,5,"Relevance: Relevant
+Domain/Sector:
+Public service
+Research type:
+Primary
+Dimensions discussed:
+Fairness, ethics"
+"Batch4",52,1,"2024-TOWARD A RESPONSIBLE FUTURE RECOMMENDATIONS FOR AI-ENABLED CLINICAL DECISION SUPPORTS et al.-.pdf"
+"Batch4",52,2,"Relevant: Relevant
+
+Justification: Discusses AI-CDS trustworthiness, bias, safety, and ethical considerations.
+
+Research type: Primary"
+"Batch4",52,3,"Relevant: Relevant
+
+Justification: Discusses AI-CDS trustworthiness, bias, safety, and ethical considerations.
+
+Research type: Primary"
+"Batch4",52,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary
+Dimensions discussed:
+Trustworthiness, bias, safety, and ethics"
+"Batch4",53,1,"2024-TOWARD CLINICAL GENERATIVE AI CONCEPTUAL FRAMEWORKN and S-.pdf"
+"Batch4",53,2,"Relevant: ""Relevant""
+
+Justification: ""Paper proposes framework for verifying AI in healthcare, addressing reliability, accuracy, and ethics in high-stakes clinical decision-making, aligning with criteria for theoretical/conceptual work on XAI ethics in healthcare."" 
+
+Research type: ""Non-primary: Conceptual Framework"" "
+"Batch4",53,3,"Relevant: ""Relevant""
+
+Justification: ""Paper proposes framework for verifying AI in healthcare, addressing reliability, accuracy, and ethics in high-stakes clinical decision-making, aligning with criteria for theoretical/conceptual work on XAI ethics in healthcare."" 
+
+Research type: ""Non-primary: Conceptual Framework"""
+"Batch4",53,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics"
+"Batch4",54,1,"2024-TOWARDS ALGORITHM AUDITING MANAGING LEGAL, ETHICAL AND TECHNOLOGICAL RISKS OF AI, ML AND ASSOCIATEDA et al.-.pdf"
+"Batch4",54,2,"Relevant: Relevant
+
+Justification: Paper addresses XAI, fairness, bias, and ethics in AI systems, including mitigation and auditing, aligning with inclusion criteria.
+
+Research type: Primary + Journal article"
+"Batch4",54,3,"Relevant: Relevant
+
+Justification: Paper addresses XAI, fairness, bias, and ethics in AI systems, including mitigation and auditing, aligning with inclusion criteria.
+
+Research type: Primary + Journal article"
+"Batch4",54,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary
+Dimensions discussed:
+Fairness, bias, ethics"
+"Batch4",55,1,"2024-Towards algorithms and models that we can trust A theoretical perspectiveL et al.-.pdf"
+"Batch4",55,2,"Relevant: Relevant 
+
+Justification: Paper explores ethical and technical metrics for trustworthy ML. It integrates fairness, explainability, robustness, privacy. Focuses on theoretical guarantees for these aspects.
+
+Research type: Primary: Theoretical/Conceptual "
+"Batch4",55,3,"Relevant: Relevant
+
+Justification: Paper explores ethical and technical metrics for trustworthy ML. It integrates fairness, explainability, robustness, privacy. Focuses on theoretical guarantees for these aspects.
+
+Research type: Primary: Theoretical/Conceptual"
+"Batch4",55,5,"Relevance: Relevant
+Domain/Sector:
+Public policy
+Research type:
+Primary conceptual
+Dimensions discussed:
+Fairness, explainability, robustness, privacy"
+"Batch4",56,1,"2024-TOWARDS AN AI-ENHANCED CYBER THREAT IN℡LIGENCE PROCESSING PIPELINEL and M-.pdf"
+"Batch4",56,2,"Relevant: Irrelevant
+
+Justification: Lacks XAI fairness/honesty focus 
+
+Research type: Non-primary; opinion piece "
+"Batch4",56,3,"Relevant: Irrelevant
+
+Justification: Lacks XAI fairness/honesty focus 
+
+Research type: Non-primary; opinion piece "
+"Batch4",56,5,"Relevance: Irrelevant
+Domain/Sector:
+Cyber security
+Research type:
+Non-Primary case study
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch4",57,1,"2024-Trust criteria for artificial intelligence in health normative and epistemic considerationsK et al.-.pdf"
+"Batch4",57,2,"Relevant: Relevant
+
+Justification: Explores trust criteria for AI in healthcare, addressing ethical and epistemic considerations.
+
+Research type: Primary + Empirical Study"
+"Batch4",57,3,"Relevant: Relevant
+
+Justification: Explores trust criteria for AI/ML in high-stakes healthcare, addressing ethical and epistemic considerations.
+
+Research type: Primary + Empirical Study"
+"Batch4",57,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary empirical
+Dimensions discussed:
+Ethics"
+"Batch4",58,1,"2024-U.S. JOB-SEEKERS' ORGANIZATIONAL JUSTICE PERCEPTIONS OF EMOTION AI-ENABLED INTERVIEWSC et al.-.pdf"
+"Batch4",58,2,"Relevant: ""Relevant""
+
+Justification: ""Examines fairness perceptions of emotion AI in hiring, high-stakes context"" 
+
+Research type: ""Primary + empirical study"" "
+"Batch4",58,3,"Relevant: ""Relevant"" 
+
+Justification: ""Explores job-seeker perceptions of emotion AI fairness in high-stakes hiring."" 
+
+Research type: ""Primary + empirical study"" "
+"Batch4",58,5,"Relevance: Relevant
+Domain/Sector:
+Recruitment
+Research type:
+Primary empirical
+Dimensions discussed:
+Fairness"
+"Batch4",59,1,"2024-Unlocking the black box analysing the EU artificial intelligence act’s framework for explainabilityG-.pdf"
+"Batch4",59,2,"Relevant: ""Relevant""
+
+Justification: Article directly addresses XAI, ethics, accountability, EU law in high-stakes domains.
+
+Research type: ""Primary + theoretical/conceptual"""
+"Batch4",59,3,"Relevant: ""Relevant""
+
+Justification: Article discusses XAI, ethics, accountability, EU law, high-stakes domains.
+
+Research type: ""Primary + theoretical/conceptual"""
+"Batch4",59,5,"Relevance: Relevant
+Domain/Sector:
+Governance
+Research type:
+Primary conceptual
+Dimensions discussed:
+Ethics"
+"Batch4",60,1,"2024-VULNERABLE STUDENT DIGITAL WELL-BEING IN AI-POWERED EDUCATIONAL DECISION SUPPORT SYSTEMS (AI-EDSS) IP et al.-.pdf"
+"Batch4",60,2,"Relevant: Irrelevant. 
+
+Justification: Focuses on AI-EDSS, not XAI fairness/honesty. 
+
+Research type: Non-primary: Conceptual paper."
+"Batch4",60,3,"Relevant: Irrelevant. 
+
+Justification: Focuses AI-EDSS, not XAI fairness/honesty. 
+
+Research type: Non-primary: Conceptual paper."
+"Batch4",60,5,"Relevance: Irrelevant
+Domain/Sector:
+Education
+Research type:
+Non-Primary conceptual
+Dimensions discussed:
+Lacks focus on fairness, honesty, ethics"
+"Batch5",1,1,"Title"
+"Batch5",1,2,"Relevance"
+"Batch5",1,3,"Relevance (Tiny)"
+"Batch5",1,4,"Data"
+"Batch5",1,5,"Relevance - Reviewed"
+"Batch5",2,1,"2025-Human centred explainable AI decision-making in he-Van Leersum and Maathuis-10.1016j.jrt.2025.100108.pdf"
+"Batch5",2,2,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Article focuses on ethical framework for HCXAI in healthcare
+Research type: Primary + Qualitative"
+"Batch5",2,3,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Article frames ethical explainable AI in healthcare .
+Research type: Primary + Qualitative"
+"Batch5",2,5,"Relevance: Relevant
+Domain/Sector:
+Healthcare
+Research type:
+Primary, qualitative
+Dimensions discussed:
+Fairness, ethics"
+"Batch5",3,1,"2025-Mitigating bias in AI model using eXplainable AI i-Alsubaie and Aleisa-10.1109ACCESS.2025.3599947.pdf"
+"Batch5",3,2,"Relevant: Relevant
+Domain/Sector: Hiring/Employment 
+Justification: Addresses bias mitigation, XAI in hiring 
+Research type: Primary + Quantitative "
+"Batch5",3,3,"Relevant: Relevant
+Domain/Sector: Hiring process
+Justification: Mitigates bias in AI hiring 
+Research type: Primary + Quantitative"
+"Batch5",3,5,"Relevance: Relevant
+Domain/Sector:
+Recruitment
+Research type:
+Primary, quantitative
+Dimensions discussed:
+Fairness, ethics, XAI"
+"Batch5",4,1,"2025-Resolving value conflicts in public AI governance-De Fine Licht-10.1016j.giq.2025.102033.pdf"
+"Batch5",4,2,"Relevant: Relevant
+Domain/Sector: Public administration
+Justification: Addresses AI ethics, fairness, decision-support 
+Research type: Primary + Qualitative"
+"Batch5",4,3,"Relevant: Relevant 
+Domain/Sector: Public decision-making
+Justification: Addresses AI value conflicts 
+Research type: Primary + Qualitative"
+"Batch5",4,5,"Relevance: Relevant
+Domain/Sector:
+Governance
+Research type:
+Primary, qualitative
+Dimensions discussed:
+Fairness, ethics, XAI"
+"Batch5",5,1,"2025-Safeguarding patients in the AI era ethics at the-Jain et al.-10.1007s40264-024-01483-9.pdf"
+"Batch5",5,2,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Explores ethical AI in pharmacovigilance, focusing on fairness, transparency, and accountability, directly aligning with XAI ethics in high-stakes healthcare.
+Research type: Review + Qualitative"
+"Batch5",5,3,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Explores AI ethics in pharmacovigilance.
+Research type: Review + Qualitative"
+"Batch5",5,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector: Healthcare
+Research type: Review, qualitative
+Dimensions discussed: Fairness, ethics
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch5",6,1,"2025-Should educational AI models include gender attrib-Li et al.-10.1007s12528-025-09467-z.pdf"
+"Batch5",6,2,"Relevant: Relevant
+Domain/Sector: Education
+Justification: Explores gender fairness, bias mitigation, XAI, predictive models.
+Research type: Primary + Quantitative"
+"Batch5",6,3,"Relevance: Relevant
+Domain/Sector: Education
+Justification: Paper explores gender fairness in educational AI models.
+Research type: Primary + Quantitative"
+"Batch5",6,5,"Relevance: Relevant
+Domain/Sector:
+Education
+Research type:
+Primary, quantitative
+Dimensions discussed:
+Fairness, XAI"
+"Batch5",7,1,"2025-Taming the triangle on the interplays between fai-Ferry et al.-10.1111coin.70113.pdf"
+"Batch5",7,2,"Relevant: Relevant
+Domain/Sector: High-stakes decision-making
+Justification: Explores interpretability, fairness, privacy interplay
+Research type: Review"
+"Batch5",7,3,"Relevance: Relevant
+Domain/Sector: General ML, High-stakes domains
+Justification: Focuses on interplays of key ethical dimensions 
+Research type: Review "
+"Batch5",7,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector: Decision-making
+Research type: Review, qualitative
+Dimensions discussed: Fairness
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"
+"Batch5",8,1,"2025-Transparent and bias-resilient AI framework for re-Cavus et al.-10.1016j.asoc.2025.113160.pdf"
+"Batch5",8,2,"Relevant: Relevant
+Domain/Sector: Law
+Justification: Framework addresses fairness, bias, transparency in criminal justice XAI.
+Research type: Primary + Quantitative"
+"Batch5",8,3,"Relevance: Relevant 
+Domain/Sector: Law
+Justification: Explores ethical AI in criminal justice, focusing on fairness, transparency, and bias mitigation.
+Research type: Primary + Quantitative "
+"Batch5",8,5,"Relevance: Relevant
+Domain/Sector:
+Law
+Research type:
+Primary, quantitative
+Dimensions discussed:
+Fairness, ethics, XAI"
+"Batch5",9,1,"2025-What is the role of explainability in medical arti-Hildt-10.3390bioengineering12040375.pdf"
+"Batch5",9,2,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Explores XAI ethics in medical AI.
+Research type: Review + Qualitative"
+"Batch5",9,3,"Relevant: Relevant
+Domain/Sector: Healthcare
+Justification: Explores ethical aspects of explainability in medical AI .
+Research type: Review + Qualitative"
+"Batch5",9,5,"Relevance: Relevant but include for comparative analysis only
+Domain/Sector: Healthcare
+Research type: Review, qualitative
+Dimensions discussed: XAI
+INCLUDE ONLY FOR COMPARATIVE ANALYSIS IN DISCUSSION SECTION"

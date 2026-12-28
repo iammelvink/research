@@ -1,0 +1,8 @@
+"run","bibliometrix","R","step","setting","records_before","records_after","removed","count_shown_on_screen","export","screenshot"
+"replication run","5.3.0","4.5.1","0_import_wos","import wos_2026.txt","","1669","","","0_import_wos.csv","0_import_wos.webp"
+"replication run","5.3.0","4.5.1","0_import_scopus","import scopus_2026.csv","","1940","","","0_import_scopus.csv","0_import_scopus.webp"
+"replication run","5.3.0","4.5.1","1_merged","merge with duplicate removal","3609","2434","1175","","1_merged.csv","1_merged.webp"
+"replication run","5.3.0","4.5.1","2_control_apply_defaults","press Apply with every option still selected","2434","1667","767","Documents 1667 of 2434; Sources 1058 of 1475; Authors 7130 of 9853","2_control_apply_defaults.csv","2_control_apply_defaults.webp"
+"replication run","5.3.0","4.5.1","3_retracted_type_deselected","document types: ARTICLE | ARTICLE; EARLY ACCESS | ARTICLE; PROCEEDINGS PAPER","2434","1665","769","Documents 1665 of 2434; Sources 1057 of 1475; Authors 7126 of 9853","3_retracted_type_deselected.csv","3_retracted_type_deselected.webp"
+"replication run","5.3.0","4.5.1","4_article_only","document type: ARTICLE","1665","1596","69","Documents 1596 of 2434; Sources 1005 of 1475; Authors 6959 of 9853","4_article_only.csv","4_article_only.webp"
+"replication run","5.3.0","4.5.1","5_publication_years","publication years 1999-2025","1596","1531","65","Documents 1531 of 2434; Sources 971 of 1475; Authors 6795 of 9853","5_publication_years.csv","5_publication_years.webp"

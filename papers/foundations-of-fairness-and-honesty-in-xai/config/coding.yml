@@ -1,0 +1,9 @@
+cross_theme:
+  Domain-specific predictive risk: {anchor: "The largest theme comprised"}
+  Healthcare trust and safety: {anchor: "A further cluster of studies"}
+  Ethics and governance reviews: {anchor: "Thirteen publications provided"}
+  Bias detection and technical fairness: {anchor: "Eleven publications focused"}
+  Recourse and causality: {anchor: "Smaller thematic clusters included"}
+  "Finance, work and allocation": {anchor: "predictive analytics in financial, employment and resource-allocation contexts \\(n"}
+  Stakeholder-centred explainability: {anchor: "stakeholder-centred perspectives on explanation requirements"}
+  Public accountability: {anchor: "legal, regulatory and public-accountability dimensions of prediction \\(n"}
