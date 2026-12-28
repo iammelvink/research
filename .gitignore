@@ -1,0 +1,65 @@
+# Caches, libraries and R state
+.cache/
+renv/library/
+renv/staging/
+renv/.library/
+.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.rdb
+*.rda
+
+# Secrets and machine-local config
+.env
+.env.*
+*.pem
+*.key
+credentials*
+papers/*/config/source.yml
+config/source.yml
+local/
+
+# Heavy source data, rebuilt from the databases
+data_raw/
+WOS-PARTS-*/
+*.xz
+*.zip
+*.pdf
+*.mp3
+*.sqlite
+*.db
+
+# Builds and dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+dist/
+build/
+target/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+
+# Extra hygiene
+.Renviron
+.RDataTmp
+*.tmp
+renv/local/
+.Rprojfiles
+coverage/
+.quarto/
+*.webp

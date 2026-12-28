@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Evidence for work done"
+message: "To cite one review, use the CITATION.cff in its folder. Add the authors before publication."
+type: software
+authors:
+  - name: "The review authors"
+license: GPL-2.0-or-later
